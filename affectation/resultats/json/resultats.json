@@ -1,0 +1,5364 @@
+{
+  "affectations": [
+    {
+      "prof_id": "P001",
+      "prof_nom": "Salma Ouarzaz",
+      "poste_id": "Lycée Al Qods|TSI|1ère année|Physique",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P002",
+      "prof_nom": "Youssef Mahmoud",
+      "poste_id": "Lycée Masira|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P003",
+      "prof_nom": "Fatima Choukri",
+      "poste_id": "Lycée Medina|ECS|1ère année|traduction",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P004",
+      "prof_nom": "Samir Mansouri",
+      "poste_id": "Lycée El Fassi|ECS|1ère année|Physique",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P005",
+      "prof_nom": "Walid Rifi",
+      "poste_id": "Lycée Atlas|TSI|1ère année|Chimie",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P006",
+      "prof_nom": "Rachid Mansouri",
+      "poste_id": "Lycée Bouregreg|MP|2ème année|Informatique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P007",
+      "prof_nom": "Salma Bouayad",
+      "poste_id": "Lycée Atlas|TSI|2ème année|SI",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P008",
+      "prof_nom": "Mohammed Saâdi",
+      "poste_id": "Lycée Bouregreg|MP|1ère année|traduction",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P009",
+      "prof_nom": "Imane Mansouri",
+      "poste_id": "Lycée Tiznit|MP|2ème année|Physique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P010",
+      "prof_nom": "Mohammed Bouayad",
+      "poste_id": "Lycée Masira|ECT|2ème année|SI",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P011",
+      "prof_nom": "Samir Choukri",
+      "poste_id": "Lycée Al Khawarizmi|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P012",
+      "prof_nom": "Abdellah Ait Ben",
+      "poste_id": "Lycée Tiznit|MP|2ème année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P013",
+      "prof_nom": "Salma Choukri",
+      "poste_id": "Lycée Saadi|ECS|2ème année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P014",
+      "prof_nom": "Salma Zoufri",
+      "poste_id": "Lycée Ibn Sina|TSI|2ème année|Français",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P015",
+      "prof_nom": "Yassine Choukri",
+      "poste_id": "Lycée Ibn Sina|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P016",
+      "prof_nom": "Mohammed Benomar",
+      "poste_id": "Lycée Al Khawarizmi|ECT|2ème année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P017",
+      "prof_nom": "Nabil Ait Ben",
+      "poste_id": "Lycée El Fassi|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P018",
+      "prof_nom": "Abdellah Ouarzaz",
+      "poste_id": "Lycée Kasbah|MP|1ère année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P019",
+      "prof_nom": "Abdellah Zoufri",
+      "poste_id": "Lycée Tiznit|MP|1ère année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P020",
+      "prof_nom": "Rachid Essaadi",
+      "poste_id": "Lycée Ribat|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P021",
+      "prof_nom": "Abdellah Hachim",
+      "poste_id": "Lycée Kasbah|PSI|1ère année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P022",
+      "prof_nom": "Imane Ziani",
+      "poste_id": "Lycée Essaouira|MP|1ère année|Anglais",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P023",
+      "prof_nom": "Rachid Rifi",
+      "poste_id": "Lycée Masira|TSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Masira",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P024",
+      "prof_nom": "Laila Ait Ben",
+      "poste_id": "Lycée Essaouira|PSI|1ère année|Anglais",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P025",
+      "prof_nom": "Salma Mansouri",
+      "poste_id": "Lycée Anfa|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P026",
+      "prof_nom": "Samir Ziani",
+      "poste_id": "Lycée Tadla|MP|2ème année|Informatique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P027",
+      "prof_nom": "Zineb Choukri",
+      "poste_id": "Lycée Masira|ECS|1ère année|SI",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P028",
+      "prof_nom": "Walid El Idrissi",
+      "poste_id": "Lycée Kasbah|PSI|1ère année|Informatique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P029",
+      "prof_nom": "Salma Boulahya",
+      "poste_id": "Lycée Rissani|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P030",
+      "prof_nom": "Mohammed Aziz",
+      "poste_id": "Lycée Tadla|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P031",
+      "prof_nom": "Zineb Benomar",
+      "poste_id": "Lycée Ribat|ECS|1ère année|Français",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P032",
+      "prof_nom": "Nabil Choukri",
+      "poste_id": "Lycée Sahara|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P033",
+      "prof_nom": "Samir Saâdi",
+      "poste_id": "Lycée Saadi|ECT|1ère année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P034",
+      "prof_nom": "Rachid Ziani",
+      "poste_id": "Lycée Ibn Sina|ECT|2ème année|SI",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P035",
+      "prof_nom": "Khadija Ait Ben",
+      "poste_id": "Lycée Essaouira|ECT|2ème année|SI",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P036",
+      "prof_nom": "Laila Boulahya",
+      "poste_id": "Lycée Essaouira|PSI|2ème année|traduction",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P037",
+      "prof_nom": "Meryem Mansouri",
+      "poste_id": "Lycée El Fassi|ECS|2ème année|Français",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P038",
+      "prof_nom": "Abdellah Rifi",
+      "poste_id": "Lycée El Fassi|MP|1ère année|traduction",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P039",
+      "prof_nom": "Walid Benomar",
+      "poste_id": "Lycée Atlas|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P040",
+      "prof_nom": "Imane Aziz",
+      "poste_id": "Lycée Rissani|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P041",
+      "prof_nom": "Omar Belkacem",
+      "poste_id": "Lycée Saadi|TSI|1ère année|SI",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P042",
+      "prof_nom": "Reda Rifi",
+      "poste_id": "Lycée El Fassi|PSI|1ère année|SI",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P043",
+      "prof_nom": "Imane Boulahya",
+      "poste_id": "Lycée Al Khawarizmi|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P044",
+      "prof_nom": "Reda Ait Ben",
+      "poste_id": "Lycée Ibn Sina|ECT|2ème année|traduction",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P045",
+      "prof_nom": "Karim Rifi",
+      "poste_id": "Lycée Kasbah|MP|1ère année|Informatique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P046",
+      "prof_nom": "Zineb Aziz",
+      "poste_id": "Lycée Essaouira|MP|2ème année|Chimie",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P047",
+      "prof_nom": "Meryem El Fassi",
+      "poste_id": "Lycée Kasbah|PSI|2ème année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P048",
+      "prof_nom": "Rachid Zoufri",
+      "poste_id": "Lycée Oued|TSI|1ère année|Français",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P049",
+      "prof_nom": "Karim Bouayad",
+      "poste_id": "Lycée Anfa|MP|2ème année|Informatique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P050",
+      "prof_nom": "Abdellah Choukri",
+      "poste_id": "Lycée Ibn Sina|TSI|2ème année|SI",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P051",
+      "prof_nom": "Meryem Essaadi",
+      "poste_id": "Lycée Tadla|MP|1ère année|Informatique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P052",
+      "prof_nom": "Reda Belkacem",
+      "poste_id": "Lycée Tadla|ECS|1ère année|Français",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P053",
+      "prof_nom": "Khadija Boulahya",
+      "poste_id": "Lycée Sahara|TSI|2ème année|traduction",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P054",
+      "prof_nom": "Youssef Bennani",
+      "poste_id": "Lycée Kasbah|ECT|1ère année|traduction",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P055",
+      "prof_nom": "Nabil Rifi",
+      "poste_id": "Lycée Saadi|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P056",
+      "prof_nom": "Salma Benomar",
+      "poste_id": "Lycée Atlas|ECS|1ère année|traduction",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P057",
+      "prof_nom": "Rachid Mahmoud",
+      "poste_id": "Lycée Masira|ECT|2ème année|Informatique",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P058",
+      "prof_nom": "Nabil El Fassi",
+      "poste_id": "Lycée Tiznit|TSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P059",
+      "prof_nom": "Khadija Bennani",
+      "poste_id": "Lycée Masira|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Masira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P060",
+      "prof_nom": "Omar Boulahya",
+      "poste_id": "Lycée Masira|PSI|1ère année|SI",
+      "etablissement": "Lycée Masira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P061",
+      "prof_nom": "Nabil Ouarzaz",
+      "poste_id": "Lycée Masira|TSI|2ème année|Physique",
+      "etablissement": "Lycée Masira",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P062",
+      "prof_nom": "Nabil Belkacem",
+      "poste_id": "Lycée Anfa|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P063",
+      "prof_nom": "Fatima Bennani",
+      "poste_id": "Lycée Al Qods|ECT|1ère année|traduction",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P064",
+      "prof_nom": "Walid Belkacem",
+      "poste_id": "Lycée Kasbah|ECT|1ère année|SI",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P065",
+      "prof_nom": "Ahmed Benomar",
+      "poste_id": "Lycée Rif|ECT|1ère année|traduction",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P066",
+      "prof_nom": "Yassine Belkacem",
+      "poste_id": "Lycée Al Khawarizmi|ECT|1ère année|Français",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P067",
+      "prof_nom": "Reda El Idrissi",
+      "poste_id": "Lycée Saadi|ECS|1ère année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P068",
+      "prof_nom": "Omar Rifi",
+      "poste_id": "Lycée Ribat|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P069",
+      "prof_nom": "Walid Ouarzaz",
+      "poste_id": "Lycée Moulay Youssef|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P070",
+      "prof_nom": "Samir Essaadi",
+      "poste_id": "Lycée Oued|PSI|1ère année|Informatique",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P071",
+      "prof_nom": "Imane El Idrissi",
+      "poste_id": "Lycée Atlas|PSI|2ème année|SI",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P072",
+      "prof_nom": "Rachid Belkacem",
+      "poste_id": "Lycée Essaouira|ECS|2ème année|traduction",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P073",
+      "prof_nom": "Walid Boulahya",
+      "poste_id": "Lycée Tiznit|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P074",
+      "prof_nom": "Ahmed Mansouri",
+      "poste_id": "Lycée Ibn Sina|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P075",
+      "prof_nom": "Reda Bennani",
+      "poste_id": "Lycée Ibn Sina|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P076",
+      "prof_nom": "Mohammed Mahmoud",
+      "poste_id": "Lycée Rif|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P077",
+      "prof_nom": "Meryem Benomar",
+      "poste_id": "Lycée Medina|TSI|1ère année|Physique",
+      "etablissement": "Lycée Medina",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P078",
+      "prof_nom": "Khadija El Amrani",
+      "poste_id": "Lycée El Fassi|PSI|1ère année|Chimie",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P079",
+      "prof_nom": "Samir Zoufri",
+      "poste_id": "Lycée Al Khawarizmi|ECS|1ère année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P080",
+      "prof_nom": "Zineb Essaadi",
+      "poste_id": "Lycée Atlas|PSI|1ère année|Français",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P081",
+      "prof_nom": "Khadija El Fassi",
+      "poste_id": "Lycée Essaouira|ECT|1ère année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P082",
+      "prof_nom": "Hicham Ouarzaz",
+      "poste_id": "Lycée El Fassi|ECS|2ème année|Informatique",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P083",
+      "prof_nom": "Ahmed El Fassi",
+      "poste_id": "Lycée Medina|MP|2ème année|traduction",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P084",
+      "prof_nom": "Hicham Benomar",
+      "poste_id": "Lycée Saadi|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P085",
+      "prof_nom": "Rachid Bouayad",
+      "poste_id": "Lycée Medina|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P086",
+      "prof_nom": "Khadija Saâdi",
+      "poste_id": "Lycée Masira|MP|2ème année|Physique",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P087",
+      "prof_nom": "Ahmed Ouarzaz",
+      "poste_id": "Lycée Tiznit|TSI|2ème année|Physique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P088",
+      "prof_nom": "Samir Benomar",
+      "poste_id": "Lycée Medina|MP|2ème année|Anglais",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P089",
+      "prof_nom": "Yassine Mansouri",
+      "poste_id": "Lycée Essaouira|ECS|2ème année|SI",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P090",
+      "prof_nom": "Omar Zoufri",
+      "poste_id": "Lycée Masira|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P091",
+      "prof_nom": "Hicham Hachim",
+      "poste_id": "Lycée Rif|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P092",
+      "prof_nom": "Omar Ouarzaz",
+      "poste_id": "Lycée Essaouira|MP|1ère année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P093",
+      "prof_nom": "Fatima Boulahya",
+      "poste_id": "Lycée Oued|PSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P094",
+      "prof_nom": "Mohammed Boulahya",
+      "poste_id": "Lycée Kasbah|ECS|1ère année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P095",
+      "prof_nom": "Nabil Aziz",
+      "poste_id": "Lycée Moulay Youssef|PSI|1ère année|Français",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P096",
+      "prof_nom": "Walid Mansouri",
+      "poste_id": "Lycée Essaouira|MP|2ème année|Physique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P097",
+      "prof_nom": "Karim Ouarzaz",
+      "poste_id": "Lycée Bouregreg|PSI|1ère année|Anglais",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P098",
+      "prof_nom": "Salma Essaadi",
+      "poste_id": "Lycée Kasbah|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P099",
+      "prof_nom": "Laila Mahmoud",
+      "poste_id": "Lycée Kasbah|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P100",
+      "prof_nom": "Zineb Ziani",
+      "poste_id": "Lycée El Fassi|PSI|2ème année|Physique",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P101",
+      "prof_nom": "Laila Belkacem",
+      "poste_id": "Lycée Kasbah|ECT|1ère année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P102",
+      "prof_nom": "Yassine El Amrani",
+      "poste_id": "Lycée Rissani|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P103",
+      "prof_nom": "Laila Hachim",
+      "poste_id": "Lycée Ribat|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P104",
+      "prof_nom": "Hicham Boulahya",
+      "poste_id": "Lycée Sahara|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P105",
+      "prof_nom": "Rachid Choukri",
+      "poste_id": "Lycée Essaouira|ECS|1ère année|Chimie",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P106",
+      "prof_nom": "Laila Choukri",
+      "poste_id": "Lycée Anfa|PSI|1ère année|traduction",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P107",
+      "prof_nom": "Nabil Boulahya",
+      "poste_id": "Lycée Al Khawarizmi|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P108",
+      "prof_nom": "Fatima Ouarzaz",
+      "poste_id": "Lycée Atlas|TSI|2ème année|traduction",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P109",
+      "prof_nom": "Nabil Mansouri",
+      "poste_id": "Lycée Ibn Sina|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P110",
+      "prof_nom": "Karim Choukri",
+      "poste_id": "Lycée Sahara|PSI|2ème année|SI",
+      "etablissement": "Lycée Sahara",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P111",
+      "prof_nom": "Imane Zoufri",
+      "poste_id": "Lycée Kasbah|ECS|2ème année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P112",
+      "prof_nom": "Zineb Zoufri",
+      "poste_id": "Lycée Bouregreg|TSI|1ère année|Français",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P113",
+      "prof_nom": "Hicham Mahmoud",
+      "poste_id": "Lycée Essaouira|PSI|1ère année|Physique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P114",
+      "prof_nom": "Nabil Saâdi",
+      "poste_id": "Lycée Sahara|TSI|2ème année|Physique",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P115",
+      "prof_nom": "Walid Hachim",
+      "poste_id": "Lycée Tiznit|PSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P116",
+      "prof_nom": "Youssef El Idrissi",
+      "poste_id": "Lycée Al Qods|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P117",
+      "prof_nom": "Youssef Benomar",
+      "poste_id": "Lycée Anfa|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P118",
+      "prof_nom": "Karim Bennani",
+      "poste_id": "Lycée Ribat|TSI|1ère année|SI",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P119",
+      "prof_nom": "Samir Bouayad",
+      "poste_id": "Lycée Ibn Sina|TSI|1ère année|traduction",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P120",
+      "prof_nom": "Khadija Ziani",
+      "poste_id": "Lycée Tadla|MP|1ère année|Chimie",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P121",
+      "prof_nom": "Walid Mahmoud",
+      "poste_id": "Lycée Ribat|ECS|2ème année|Physique",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P122",
+      "prof_nom": "Laila El Amrani",
+      "poste_id": "Lycée Medina|ECS|1ère année|Français",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P123",
+      "prof_nom": "Abdellah Mansouri",
+      "poste_id": "Lycée Ibn Sina|ECS|1ère année|Français",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P124",
+      "prof_nom": "Ahmed Zoufri",
+      "poste_id": "Lycée El Fassi|MP|1ère année|SI",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P125",
+      "prof_nom": "Salma Hachim",
+      "poste_id": "Lycée Tadla|ECS|2ème année|Physique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P126",
+      "prof_nom": "Khadija Ouarzaz",
+      "poste_id": "Lycée Essaouira|MP|2ème année|SI",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P127",
+      "prof_nom": "Nabil Ziani",
+      "poste_id": "Lycée Essaouira|ECT|2ème année|Informatique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P128",
+      "prof_nom": "Hicham Saâdi",
+      "poste_id": "Lycée Tiznit|MP|2ème année|Informatique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P129",
+      "prof_nom": "Karim Boulahya",
+      "poste_id": "Lycée Essaouira|TSI|2ème année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P130",
+      "prof_nom": "Ahmed Aziz",
+      "poste_id": "Lycée Saadi|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P131",
+      "prof_nom": "Abdellah El Fassi",
+      "poste_id": "Lycée Kasbah|ECS|1ère année|SI",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P132",
+      "prof_nom": "Meryem Aziz",
+      "poste_id": "Lycée Rif|ECT|1ère année|Physique",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P133",
+      "prof_nom": "Reda Ouarzaz",
+      "poste_id": "Lycée Essaouira|MP|1ère année|Informatique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P134",
+      "prof_nom": "Karim Zoufri",
+      "poste_id": "Lycée Atlas|ECS|2ème année|Français",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P135",
+      "prof_nom": "Laila Bennani",
+      "poste_id": "Lycée Atlas|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P136",
+      "prof_nom": "Youssef Ait Ben",
+      "poste_id": "Lycée Atlas|ECT|2ème année|SI",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P137",
+      "prof_nom": "Reda El Fassi",
+      "poste_id": "Lycée Masira|MP|2ème année|Anglais",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P138",
+      "prof_nom": "Reda Mahmoud",
+      "poste_id": "Lycée Saadi|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P139",
+      "prof_nom": "Abdellah Mahmoud",
+      "poste_id": "Lycée Rissani|ECS|2ème année|SI",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P140",
+      "prof_nom": "Khadija Hachim",
+      "poste_id": "Lycée Rissani|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P141",
+      "prof_nom": "Meryem El Amrani",
+      "poste_id": "Lycée Ibn Sina|MP|2ème année|traduction",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P142",
+      "prof_nom": "Ahmed Mahmoud",
+      "poste_id": "Lycée Rissani|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P143",
+      "prof_nom": "Youssef Saâdi",
+      "poste_id": "Lycée Al Khawarizmi|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "type": "Nouveau"
+    },
+    {
+      "prof_id": "P144",
+      "prof_nom": "Reda Ziani",
+      "poste_id": "Lycée Rif|ECT|2ème année|Français",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P145",
+      "prof_nom": "Yassine El Fassi",
+      "poste_id": "Lycée El Fassi|MP|1ère année|Français",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P146",
+      "prof_nom": "Hicham El Amrani",
+      "poste_id": "Lycée Essaouira|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P147",
+      "prof_nom": "Khadija Choukri",
+      "poste_id": "Lycée Ibn Sina|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "type": "Rapprochement"
+    },
+    {
+      "prof_id": "P148",
+      "prof_nom": "Ahmed Ziani",
+      "poste_id": "Lycée Kasbah|ECS|2ème année|traduction",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P149",
+      "prof_nom": "Abdellah Benomar",
+      "poste_id": "Lycée El Fassi|PSI|1ère année|Français",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "type": "Ancien"
+    },
+    {
+      "prof_id": "P150",
+      "prof_nom": "Khadija Mansouri",
+      "poste_id": "Lycée Anfa|MP|1ère année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "type": "Rapprochement"
+    }
+  ],
+  "non_affectes": [],
+  "postes_non_pourvus": [
+    {
+      "id": "Lycée Essaouira|PSI|1ère année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|PSI|1ère année|SI",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|PSI|2ème année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|MP|1ère année|traduction",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|MP|2ème année|traduction",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECT|1ère année|SI",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECT|2ème année|Physique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECT|2ème année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|TSI|1ère année|Physique",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|TSI|1ère année|traduction",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|TSI|2ème année|Anglais",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|TSI|2ème année|SI",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECS|1ère année|Français",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Essaouira|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Essaouira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée El Fassi|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|ECS|1ère année|SI",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|ECS|2ème année|SI",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|PSI|2ème année|Chimie",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|PSI|2ème année|Anglais",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|PSI|2ème année|Informatique",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|MP|1ère année|Anglais",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|MP|2ème année|Chimie",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|MP|2ème année|Français",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|MP|2ème année|traduction",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée El Fassi|MP|2ème année|SI",
+      "etablissement": "Lycée El Fassi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Kasbah|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECT|1ère année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECT|2ème année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECT|2ème année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECT|2ème année|traduction",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|1ère année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|1ère année|Anglais",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|1ère année|SI",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|2ème année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|ECS|2ème année|SI",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|1ère année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|1ère année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|2ème année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|2ème année|Français",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|2ème année|Anglais",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|MP|1ère année|Physique",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|MP|1ère année|SI",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|MP|2ème année|Chimie",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|MP|2ème année|Anglais",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Kasbah|MP|2ème année|SI",
+      "etablissement": "Lycée Kasbah",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Atlas|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECS|2ème année|SI",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|1ère année|Physique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|1ère année|Français",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|1ère année|Anglais",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|2ème année|Physique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|2ème année|Chimie",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|MP|2ème année|Français",
+      "etablissement": "Lycée Atlas",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|PSI|1ère année|Physique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|PSI|1ère année|Informatique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|PSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|PSI|2ème année|traduction",
+      "etablissement": "Lycée Atlas",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|TSI|1ère année|traduction",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|TSI|2ème année|Physique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECT|1ère année|Français",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECT|1ère année|traduction",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECT|2ème année|Physique",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Atlas|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Atlas",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|1ère année|Physique",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|1ère année|Français",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECS|2ème année|traduction",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECT|1ère année|Français",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|ECT|2ème année|Informatique",
+      "etablissement": "Lycée Rissani",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|1ère année|Chimie",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|1ère année|Français",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|1ère année|traduction",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|2ème année|Français",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Rissani|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Rissani",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|1ère année|Français",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|1ère année|traduction",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|2ème année|Français",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|TSI|1ère année|traduction",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|TSI|1ère année|SI",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|TSI|2ème année|Physique",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|TSI|2ème année|Français",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|TSI|2ème année|Anglais",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECT|1ère année|Français",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECT|2ème année|Physique",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Al Qods|ECT|2ème année|traduction",
+      "etablissement": "Lycée Al Qods",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Ribat|TSI|1ère année|Physique",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|TSI|1ère année|Français",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|TSI|2ème année|Physique",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|TSI|2ème année|SI",
+      "etablissement": "Lycée Ribat",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECS|1ère année|Chimie",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECS|1ère année|SI",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECS|2ème année|Français",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECS|2ème année|traduction",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|1ère année|traduction",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|2ème année|Physique",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|2ème année|Français",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ribat|ECT|2ème année|traduction",
+      "etablissement": "Lycée Ribat",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Meknès"
+    },
+    {
+      "id": "Lycée Ibn Sina|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|MP|1ère année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|MP|1ère année|traduction",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|MP|2ème année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|MP|2ème année|Anglais",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|TSI|1ère année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|TSI|2ème année|traduction",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECT|1ère année|Physique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECT|2ème année|Français",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECS|1ère année|Physique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|ECS|2ème année|traduction",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|PSI|1ère année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|PSI|1ère année|Informatique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|PSI|2ème année|Physique",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Ibn Sina|PSI|2ème année|Français",
+      "etablissement": "Lycée Ibn Sina",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|1ère année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|1ère année|Français",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|1ère année|Anglais",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|1ère année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|2ème année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|2ème année|Chimie",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|2ème année|Français",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|MP|2ème année|traduction",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|1ère année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|1ère année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|1ère année|traduction",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|1ère année|SI",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|2ème année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|PSI|2ème année|SI",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECT|1ère année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECT|1ère année|SI",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECT|2ème année|Français",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECS|1ère année|SI",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|ECS|2ème année|SI",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|TSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|TSI|1ère année|Physique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|TSI|2ème année|traduction",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Al Khawarizmi|TSI|2ème année|SI",
+      "etablissement": "Lycée Al Khawarizmi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Saadi|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECT|2ème année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECT|2ème année|traduction",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECT|2ème année|SI",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|1ère année|Physique",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|1ère année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|2ème année|Physique",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|2ème année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|2ème année|Anglais",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|2ème année|traduction",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|TSI|2ème année|SI",
+      "etablissement": "Lycée Saadi",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|1ère année|Français",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|1ère année|traduction",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|1ère année|SI",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|2ème année|Physique",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|MP|2ème année|Chimie",
+      "etablissement": "Lycée Saadi",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Saadi|ECS|2ème année|traduction",
+      "etablissement": "Lycée Saadi",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Oujda"
+    },
+    {
+      "id": "Lycée Oued|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|1ère année|traduction",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|1ère année|SI",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|2ème année|Physique",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|2ème année|Français",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|ECT|2ème année|SI",
+      "etablissement": "Lycée Oued",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|1ère année|traduction",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|1ère année|SI",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|2ème année|Anglais",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|TSI|2ème année|SI",
+      "etablissement": "Lycée Oued",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|1ère année|Physique",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|1ère année|Français",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|1ère année|traduction",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|1ère année|SI",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|2ème année|Français",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Oued|PSI|2ème année|SI",
+      "etablissement": "Lycée Oued",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Tadla|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECS|1ère année|traduction",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECS|2ème année|Français",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|1ère année|Physique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|1ère année|Français",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|1ère année|traduction",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|2ème année|Physique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|ECT|2ème année|Français",
+      "etablissement": "Lycée Tadla",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|1ère année|Chimie",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|1ère année|traduction",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|2ème année|Français",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|2ème année|Anglais",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|MP|1ère année|Physique",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|MP|1ère année|traduction",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|MP|2ème année|Chimie",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Tadla|MP|2ème année|SI",
+      "etablissement": "Lycée Tadla",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Sahara|ECT|1ère année|Français",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|ECT|1ère année|traduction",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|ECT|2ème année|Français",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|ECT|2ème année|SI",
+      "etablissement": "Lycée Sahara",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|1ère année|Physique",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|1ère année|SI",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|2ème année|Français",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|TSI|2ème année|SI",
+      "etablissement": "Lycée Sahara",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Sahara",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|PSI|1ère année|Physique",
+      "etablissement": "Lycée Sahara",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|PSI|1ère année|Français",
+      "etablissement": "Lycée Sahara",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|PSI|2ème année|Physique",
+      "etablissement": "Lycée Sahara",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Sahara|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Sahara",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Rabat"
+    },
+    {
+      "id": "Lycée Rif|TSI|1ère année|Physique",
+      "etablissement": "Lycée Rif",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|TSI|1ère année|Chimie",
+      "etablissement": "Lycée Rif",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Rif",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Rif",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|TSI|2ème année|traduction",
+      "etablissement": "Lycée Rif",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|TSI|2ème année|SI",
+      "etablissement": "Lycée Rif",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECT|1ère année|Anglais",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECT|2ème année|Informatique",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECT|2ème année|SI",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|1ère année|Français",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|1ère année|Anglais",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|1ère année|Informatique",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|2ème année|Physique",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|2ème année|Français",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Rif",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|1ère année|Physique",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|1ère année|Chimie",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|1ère année|Anglais",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|1ère année|SI",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|2ème année|Physique",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|2ème année|Chimie",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|2ème année|Français",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|MP|2ème année|SI",
+      "etablissement": "Lycée Rif",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|1ère année|SI",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|2ème année|Français",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Rif|ECS|2ème année|traduction",
+      "etablissement": "Lycée Rif",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Marrakech"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|1ère année|Physique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|1ère année|Anglais",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|1ère année|SI",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|2ème année|Physique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|2ème année|Français",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|MP|2ème année|Anglais",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|TSI|1ère année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|TSI|1ère année|traduction",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|TSI|2ème année|SI",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|1ère année|Physique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|1ère année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|2ème année|Physique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|1ère année|Physique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|1ère année|SI",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|2ème année|Anglais",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECT|2ème année|SI",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|1ère année|Chimie",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|1ère année|Français",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|1ère année|SI",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|2ème année|Français",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Moulay Youssef|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Moulay Youssef",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Kénitra"
+    },
+    {
+      "id": "Lycée Anfa|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|MP|1ère année|Physique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|MP|1ère année|Informatique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|MP|2ème année|Physique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|MP|2ème année|Français",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|MP|2ème année|traduction",
+      "etablissement": "Lycée Anfa",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|ECS|1ère année|Chimie",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|ECS|1ère année|Français",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|ECS|1ère année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|ECS|2ème année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|PSI|1ère année|Anglais",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|PSI|1ère année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|PSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|PSI|2ème année|Chimie",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|PSI|2ème année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|TSI|1ère année|traduction",
+      "etablissement": "Lycée Anfa",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|TSI|1ère année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|TSI|2ème année|Physique",
+      "etablissement": "Lycée Anfa",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|TSI|2ème année|Français",
+      "etablissement": "Lycée Anfa",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Anfa|TSI|2ème année|SI",
+      "etablissement": "Lycée Anfa",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Casablanca"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|1ère année|Physique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|1ère année|Informatique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|2ème année|Physique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|2ème année|Français",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|MP|2ème année|Anglais",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|PSI|1ère année|Physique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|PSI|1ère année|traduction",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|PSI|2ème année|traduction",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|1ère année|Physique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|1ère année|Informatique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|1ère année|traduction",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|2ème année|Français",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Bouregreg|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Bouregreg",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Fès"
+    },
+    {
+      "id": "Lycée Tiznit|TSI|1ère année|Physique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|TSI|1ère année|Français",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|TSI|2ème année|Informatique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|TSI|2ème année|SI",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|1ère année|Chimie",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|1ère année|Français",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|1ère année|Informatique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|2ème année|Physique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|2ème année|Chimie",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|2ème année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|2ème année|traduction",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|ECS|2ème année|SI",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|MP|1ère année|Informatique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|MP|1ère année|traduction",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|MP|1ère année|SI",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|1ère année|Chimie",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|1ère année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|1ère année|traduction",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|2ème année|Français",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|2ème année|Anglais",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Anglais",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Tiznit|PSI|2ème année|SI",
+      "etablissement": "Lycée Tiznit",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Agadir"
+    },
+    {
+      "id": "Lycée Masira|ECS|1ère année|Mathématiques",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECS|1ère année|Français",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECS|2ème année|Physique",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECS|2ème année|traduction",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECS|2ème année|SI",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|MP|1ère année|Mathématiques",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|MP|1ère année|Physique",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|MP|1ère année|Chimie",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|MP|1ère année|Français",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|MP|2ème année|Français",
+      "etablissement": "Lycée Masira",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECT|1ère année|Mathématiques",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECT|1ère année|Chimie",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Masira",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|TSI|1ère année|Physique",
+      "etablissement": "Lycée Masira",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|TSI|1ère année|Anglais",
+      "etablissement": "Lycée Masira",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|TSI|2ème année|Chimie",
+      "etablissement": "Lycée Masira",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|TSI|2ème année|SI",
+      "etablissement": "Lycée Masira",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|PSI|1ère année|Mathématiques",
+      "etablissement": "Lycée Masira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Mathématiques",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|PSI|1ère année|Physique",
+      "etablissement": "Lycée Masira",
+      "filiere": "PSI",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|PSI|2ème année|Informatique",
+      "etablissement": "Lycée Masira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Masira|PSI|2ème année|traduction",
+      "etablissement": "Lycée Masira",
+      "filiere": "PSI",
+      "niveau": "2ème année",
+      "matiere": "traduction",
+      "ville": "Tétouan"
+    },
+    {
+      "id": "Lycée Medina|TSI|1ère année|traduction",
+      "etablissement": "Lycée Medina",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "traduction",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|TSI|1ère année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "TSI",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|TSI|2ème année|Mathématiques",
+      "etablissement": "Lycée Medina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|TSI|2ème année|Physique",
+      "etablissement": "Lycée Medina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|TSI|2ème année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "TSI",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECS|1ère année|Anglais",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "Anglais",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECS|1ère année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECS|2ème année|Mathématiques",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECS|2ème année|Français",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECS|2ème année|Informatique",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECS|2ème année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECS",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|1ère année|Physique",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|1ère année|Français",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|1ère année|Informatique",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|1ère année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|2ème année|Mathématiques",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|2ème année|Chimie",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Chimie",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|ECT|2ème année|Informatique",
+      "etablissement": "Lycée Medina",
+      "filiere": "ECT",
+      "niveau": "2ème année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|1ère année|Physique",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Physique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|1ère année|Français",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|1ère année|Informatique",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "Informatique",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|1ère année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "1ère année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|2ème année|Mathématiques",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Mathématiques",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|2ème année|Français",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "Français",
+      "ville": "Tanger"
+    },
+    {
+      "id": "Lycée Medina|MP|2ème année|SI",
+      "etablissement": "Lycée Medina",
+      "filiere": "MP",
+      "niveau": "2ème année",
+      "matiere": "SI",
+      "ville": "Tanger"
+    }
+  ],
+  "iterations_cascade": 130
+}

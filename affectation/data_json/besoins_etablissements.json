@@ -1,0 +1,1904 @@
+[
+  {
+    "établissement": "Lycée Essaouira",
+    "ville": "Agadir",
+    "filières": {
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée El Fassi",
+    "ville": "Marrakech",
+    "filières": {
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Kasbah",
+    "ville": "Casablanca",
+    "filières": {
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Atlas",
+    "ville": "Meknès",
+    "filières": {
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Rissani",
+    "ville": "Fès",
+    "filières": {
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Al Qods",
+    "ville": "Tanger",
+    "filières": {
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Ribat",
+    "ville": "Meknès",
+    "filières": {
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Ibn Sina",
+    "ville": "Rabat",
+    "filières": {
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Al Khawarizmi",
+    "ville": "Kénitra",
+    "filières": {
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Saadi",
+    "ville": "Oujda",
+    "filières": {
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Oued",
+    "ville": "Tanger",
+    "filières": {
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Tadla",
+    "ville": "Tétouan",
+    "filières": {
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Sahara",
+    "ville": "Rabat",
+    "filières": {
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Rif",
+    "ville": "Marrakech",
+    "filières": {
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Moulay Youssef",
+    "ville": "Kénitra",
+    "filières": {
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Anfa",
+    "ville": "Casablanca",
+    "filières": {
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Bouregreg",
+    "ville": "Fès",
+    "filières": {
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Tiznit",
+    "ville": "Agadir",
+    "filières": {
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Masira",
+    "ville": "Tétouan",
+    "filières": {
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 1
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 0
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "PSI": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 1,
+          "SI": 0
+        }
+      }
+    }
+  },
+  {
+    "établissement": "Lycée Medina",
+    "ville": "Tanger",
+    "filières": {
+      "TSI": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 0,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECS": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        }
+      },
+      "ECT": {
+        "1ère année": {
+          "Mathématiques": 0,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 1,
+          "Français": 0,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 0
+        }
+      },
+      "MP": {
+        "1ère année": {
+          "Mathématiques": 1,
+          "Physique": 1,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 0,
+          "Informatique": 1,
+          "traduction": 0,
+          "SI": 1
+        },
+        "2ème année": {
+          "Mathématiques": 1,
+          "Physique": 0,
+          "Chimie": 0,
+          "Français": 1,
+          "Anglais": 1,
+          "Informatique": 0,
+          "traduction": 1,
+          "SI": 1
+        }
+      }
+    }
+  }
+]

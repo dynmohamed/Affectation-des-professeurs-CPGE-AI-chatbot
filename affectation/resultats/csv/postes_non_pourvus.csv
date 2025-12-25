@@ -1,0 +1,483 @@
+﻿id;etablissement;filiere;niveau;matiere;ville
+Lycée Essaouira|PSI|1ère année|Français;Lycée Essaouira;PSI;1ère année;Français;Agadir
+Lycée Essaouira|PSI|1ère année|SI;Lycée Essaouira;PSI;1ère année;SI;Agadir
+Lycée Essaouira|PSI|2ème année|Français;Lycée Essaouira;PSI;2ème année;Français;Agadir
+Lycée Essaouira|PSI|2ème année|Anglais;Lycée Essaouira;PSI;2ème année;Anglais;Agadir
+Lycée Essaouira|MP|1ère année|Mathématiques;Lycée Essaouira;MP;1ère année;Mathématiques;Agadir
+Lycée Essaouira|MP|1ère année|traduction;Lycée Essaouira;MP;1ère année;traduction;Agadir
+Lycée Essaouira|MP|2ème année|traduction;Lycée Essaouira;MP;2ème année;traduction;Agadir
+Lycée Essaouira|ECT|1ère année|Chimie;Lycée Essaouira;ECT;1ère année;Chimie;Agadir
+Lycée Essaouira|ECT|1ère année|SI;Lycée Essaouira;ECT;1ère année;SI;Agadir
+Lycée Essaouira|ECT|2ème année|Physique;Lycée Essaouira;ECT;2ème année;Physique;Agadir
+Lycée Essaouira|ECT|2ème année|Chimie;Lycée Essaouira;ECT;2ème année;Chimie;Agadir
+Lycée Essaouira|ECT|2ème année|Français;Lycée Essaouira;ECT;2ème année;Français;Agadir
+Lycée Essaouira|TSI|1ère année|Physique;Lycée Essaouira;TSI;1ère année;Physique;Agadir
+Lycée Essaouira|TSI|1ère année|Anglais;Lycée Essaouira;TSI;1ère année;Anglais;Agadir
+Lycée Essaouira|TSI|1ère année|traduction;Lycée Essaouira;TSI;1ère année;traduction;Agadir
+Lycée Essaouira|TSI|2ème année|Anglais;Lycée Essaouira;TSI;2ème année;Anglais;Agadir
+Lycée Essaouira|TSI|2ème année|SI;Lycée Essaouira;TSI;2ème année;SI;Agadir
+Lycée Essaouira|ECS|1ère année|Français;Lycée Essaouira;ECS;1ère année;Français;Agadir
+Lycée Essaouira|ECS|1ère année|Anglais;Lycée Essaouira;ECS;1ère année;Anglais;Agadir
+Lycée Essaouira|ECS|2ème année|Mathématiques;Lycée Essaouira;ECS;2ème année;Mathématiques;Agadir
+Lycée El Fassi|ECS|1ère année|Mathématiques;Lycée El Fassi;ECS;1ère année;Mathématiques;Marrakech
+Lycée El Fassi|ECS|1ère année|SI;Lycée El Fassi;ECS;1ère année;SI;Marrakech
+Lycée El Fassi|ECS|2ème année|SI;Lycée El Fassi;ECS;2ème année;SI;Marrakech
+Lycée El Fassi|PSI|2ème année|Chimie;Lycée El Fassi;PSI;2ème année;Chimie;Marrakech
+Lycée El Fassi|PSI|2ème année|Anglais;Lycée El Fassi;PSI;2ème année;Anglais;Marrakech
+Lycée El Fassi|PSI|2ème année|Informatique;Lycée El Fassi;PSI;2ème année;Informatique;Marrakech
+Lycée El Fassi|MP|1ère année|Mathématiques;Lycée El Fassi;MP;1ère année;Mathématiques;Marrakech
+Lycée El Fassi|MP|1ère année|Anglais;Lycée El Fassi;MP;1ère année;Anglais;Marrakech
+Lycée El Fassi|MP|2ème année|Chimie;Lycée El Fassi;MP;2ème année;Chimie;Marrakech
+Lycée El Fassi|MP|2ème année|Français;Lycée El Fassi;MP;2ème année;Français;Marrakech
+Lycée El Fassi|MP|2ème année|traduction;Lycée El Fassi;MP;2ème année;traduction;Marrakech
+Lycée El Fassi|MP|2ème année|SI;Lycée El Fassi;MP;2ème année;SI;Marrakech
+Lycée Kasbah|ECT|1ère année|Chimie;Lycée Kasbah;ECT;1ère année;Chimie;Casablanca
+Lycée Kasbah|ECT|1ère année|Français;Lycée Kasbah;ECT;1ère année;Français;Casablanca
+Lycée Kasbah|ECT|2ème année|Physique;Lycée Kasbah;ECT;2ème année;Physique;Casablanca
+Lycée Kasbah|ECT|2ème année|Chimie;Lycée Kasbah;ECT;2ème année;Chimie;Casablanca
+Lycée Kasbah|ECT|2ème année|Français;Lycée Kasbah;ECT;2ème année;Français;Casablanca
+Lycée Kasbah|ECT|2ème année|traduction;Lycée Kasbah;ECT;2ème année;traduction;Casablanca
+Lycée Kasbah|PSI|1ère année|Physique;Lycée Kasbah;PSI;1ère année;Physique;Casablanca
+Lycée Kasbah|PSI|1ère année|Anglais;Lycée Kasbah;PSI;1ère année;Anglais;Casablanca
+Lycée Kasbah|PSI|1ère année|SI;Lycée Kasbah;PSI;1ère année;SI;Casablanca
+Lycée Kasbah|PSI|2ème année|Physique;Lycée Kasbah;PSI;2ème année;Physique;Casablanca
+Lycée Kasbah|PSI|2ème année|Chimie;Lycée Kasbah;PSI;2ème année;Chimie;Casablanca
+Lycée Kasbah|PSI|2ème année|Anglais;Lycée Kasbah;PSI;2ème année;Anglais;Casablanca
+Lycée Kasbah|PSI|2ème année|Informatique;Lycée Kasbah;PSI;2ème année;Informatique;Casablanca
+Lycée Kasbah|ECS|1ère année|Informatique;Lycée Kasbah;ECS;1ère année;Informatique;Casablanca
+Lycée Kasbah|ECS|2ème année|Mathématiques;Lycée Kasbah;ECS;2ème année;Mathématiques;Casablanca
+Lycée Kasbah|ECS|2ème année|Anglais;Lycée Kasbah;ECS;2ème année;Anglais;Casablanca
+Lycée Kasbah|ECS|2ème année|SI;Lycée Kasbah;ECS;2ème année;SI;Casablanca
+Lycée Kasbah|TSI|1ère année|Mathématiques;Lycée Kasbah;TSI;1ère année;Mathématiques;Casablanca
+Lycée Kasbah|TSI|1ère année|Physique;Lycée Kasbah;TSI;1ère année;Physique;Casablanca
+Lycée Kasbah|TSI|1ère année|Français;Lycée Kasbah;TSI;1ère année;Français;Casablanca
+Lycée Kasbah|TSI|1ère année|Anglais;Lycée Kasbah;TSI;1ère année;Anglais;Casablanca
+Lycée Kasbah|TSI|2ème année|Physique;Lycée Kasbah;TSI;2ème année;Physique;Casablanca
+Lycée Kasbah|TSI|2ème année|Français;Lycée Kasbah;TSI;2ème année;Français;Casablanca
+Lycée Kasbah|TSI|2ème année|Anglais;Lycée Kasbah;TSI;2ème année;Anglais;Casablanca
+Lycée Kasbah|TSI|2ème année|Informatique;Lycée Kasbah;TSI;2ème année;Informatique;Casablanca
+Lycée Kasbah|MP|1ère année|Physique;Lycée Kasbah;MP;1ère année;Physique;Casablanca
+Lycée Kasbah|MP|1ère année|SI;Lycée Kasbah;MP;1ère année;SI;Casablanca
+Lycée Kasbah|MP|2ème année|Chimie;Lycée Kasbah;MP;2ème année;Chimie;Casablanca
+Lycée Kasbah|MP|2ème année|Anglais;Lycée Kasbah;MP;2ème année;Anglais;Casablanca
+Lycée Kasbah|MP|2ème année|SI;Lycée Kasbah;MP;2ème année;SI;Casablanca
+Lycée Atlas|ECS|1ère année|Mathématiques;Lycée Atlas;ECS;1ère année;Mathématiques;Meknès
+Lycée Atlas|ECS|1ère année|Informatique;Lycée Atlas;ECS;1ère année;Informatique;Meknès
+Lycée Atlas|ECS|2ème année|Anglais;Lycée Atlas;ECS;2ème année;Anglais;Meknès
+Lycée Atlas|ECS|2ème année|Informatique;Lycée Atlas;ECS;2ème année;Informatique;Meknès
+Lycée Atlas|ECS|2ème année|SI;Lycée Atlas;ECS;2ème année;SI;Meknès
+Lycée Atlas|MP|1ère année|Mathématiques;Lycée Atlas;MP;1ère année;Mathématiques;Meknès
+Lycée Atlas|MP|1ère année|Physique;Lycée Atlas;MP;1ère année;Physique;Meknès
+Lycée Atlas|MP|1ère année|Français;Lycée Atlas;MP;1ère année;Français;Meknès
+Lycée Atlas|MP|1ère année|Anglais;Lycée Atlas;MP;1ère année;Anglais;Meknès
+Lycée Atlas|MP|2ème année|Physique;Lycée Atlas;MP;2ème année;Physique;Meknès
+Lycée Atlas|MP|2ème année|Chimie;Lycée Atlas;MP;2ème année;Chimie;Meknès
+Lycée Atlas|MP|2ème année|Français;Lycée Atlas;MP;2ème année;Français;Meknès
+Lycée Atlas|PSI|1ère année|Physique;Lycée Atlas;PSI;1ère année;Physique;Meknès
+Lycée Atlas|PSI|1ère année|Informatique;Lycée Atlas;PSI;1ère année;Informatique;Meknès
+Lycée Atlas|PSI|2ème année|Mathématiques;Lycée Atlas;PSI;2ème année;Mathématiques;Meknès
+Lycée Atlas|PSI|2ème année|Chimie;Lycée Atlas;PSI;2ème année;Chimie;Meknès
+Lycée Atlas|PSI|2ème année|Informatique;Lycée Atlas;PSI;2ème année;Informatique;Meknès
+Lycée Atlas|PSI|2ème année|traduction;Lycée Atlas;PSI;2ème année;traduction;Meknès
+Lycée Atlas|TSI|1ère année|Informatique;Lycée Atlas;TSI;1ère année;Informatique;Meknès
+Lycée Atlas|TSI|1ère année|traduction;Lycée Atlas;TSI;1ère année;traduction;Meknès
+Lycée Atlas|TSI|2ème année|Mathématiques;Lycée Atlas;TSI;2ème année;Mathématiques;Meknès
+Lycée Atlas|TSI|2ème année|Physique;Lycée Atlas;TSI;2ème année;Physique;Meknès
+Lycée Atlas|TSI|2ème année|Informatique;Lycée Atlas;TSI;2ème année;Informatique;Meknès
+Lycée Atlas|ECT|1ère année|Français;Lycée Atlas;ECT;1ère année;Français;Meknès
+Lycée Atlas|ECT|1ère année|traduction;Lycée Atlas;ECT;1ère année;traduction;Meknès
+Lycée Atlas|ECT|2ème année|Mathématiques;Lycée Atlas;ECT;2ème année;Mathématiques;Meknès
+Lycée Atlas|ECT|2ème année|Physique;Lycée Atlas;ECT;2ème année;Physique;Meknès
+Lycée Atlas|ECT|2ème année|Chimie;Lycée Atlas;ECT;2ème année;Chimie;Meknès
+Lycée Rissani|ECS|1ère année|Mathématiques;Lycée Rissani;ECS;1ère année;Mathématiques;Fès
+Lycée Rissani|ECS|1ère année|Physique;Lycée Rissani;ECS;1ère année;Physique;Fès
+Lycée Rissani|ECS|1ère année|Français;Lycée Rissani;ECS;1ère année;Français;Fès
+Lycée Rissani|ECS|1ère année|Anglais;Lycée Rissani;ECS;1ère année;Anglais;Fès
+Lycée Rissani|ECS|2ème année|Mathématiques;Lycée Rissani;ECS;2ème année;Mathématiques;Fès
+Lycée Rissani|ECS|2ème année|Anglais;Lycée Rissani;ECS;2ème année;Anglais;Fès
+Lycée Rissani|ECS|2ème année|traduction;Lycée Rissani;ECS;2ème année;traduction;Fès
+Lycée Rissani|ECT|1ère année|Français;Lycée Rissani;ECT;1ère année;Français;Fès
+Lycée Rissani|ECT|1ère année|Informatique;Lycée Rissani;ECT;1ère année;Informatique;Fès
+Lycée Rissani|ECT|2ème année|Chimie;Lycée Rissani;ECT;2ème année;Chimie;Fès
+Lycée Rissani|ECT|2ème année|Anglais;Lycée Rissani;ECT;2ème année;Anglais;Fès
+Lycée Rissani|ECT|2ème année|Informatique;Lycée Rissani;ECT;2ème année;Informatique;Fès
+Lycée Rissani|PSI|1ère année|Chimie;Lycée Rissani;PSI;1ère année;Chimie;Fès
+Lycée Rissani|PSI|1ère année|Français;Lycée Rissani;PSI;1ère année;Français;Fès
+Lycée Rissani|PSI|1ère année|traduction;Lycée Rissani;PSI;1ère année;traduction;Fès
+Lycée Rissani|PSI|2ème année|Chimie;Lycée Rissani;PSI;2ème année;Chimie;Fès
+Lycée Rissani|PSI|2ème année|Français;Lycée Rissani;PSI;2ème année;Français;Fès
+Lycée Rissani|PSI|2ème année|Anglais;Lycée Rissani;PSI;2ème année;Anglais;Fès
+Lycée Rissani|PSI|2ème année|Informatique;Lycée Rissani;PSI;2ème année;Informatique;Fès
+Lycée Al Qods|ECS|1ère année|Français;Lycée Al Qods;ECS;1ère année;Français;Tanger
+Lycée Al Qods|ECS|1ère année|Anglais;Lycée Al Qods;ECS;1ère année;Anglais;Tanger
+Lycée Al Qods|ECS|1ère année|traduction;Lycée Al Qods;ECS;1ère année;traduction;Tanger
+Lycée Al Qods|ECS|2ème année|Mathématiques;Lycée Al Qods;ECS;2ème année;Mathématiques;Tanger
+Lycée Al Qods|ECS|2ème année|Français;Lycée Al Qods;ECS;2ème année;Français;Tanger
+Lycée Al Qods|ECS|2ème année|Anglais;Lycée Al Qods;ECS;2ème année;Anglais;Tanger
+Lycée Al Qods|ECS|2ème année|Informatique;Lycée Al Qods;ECS;2ème année;Informatique;Tanger
+Lycée Al Qods|TSI|1ère année|traduction;Lycée Al Qods;TSI;1ère année;traduction;Tanger
+Lycée Al Qods|TSI|1ère année|SI;Lycée Al Qods;TSI;1ère année;SI;Tanger
+Lycée Al Qods|TSI|2ème année|Physique;Lycée Al Qods;TSI;2ème année;Physique;Tanger
+Lycée Al Qods|TSI|2ème année|Français;Lycée Al Qods;TSI;2ème année;Français;Tanger
+Lycée Al Qods|TSI|2ème année|Anglais;Lycée Al Qods;TSI;2ème année;Anglais;Tanger
+Lycée Al Qods|TSI|2ème année|Informatique;Lycée Al Qods;TSI;2ème année;Informatique;Tanger
+Lycée Al Qods|ECT|1ère année|Mathématiques;Lycée Al Qods;ECT;1ère année;Mathématiques;Tanger
+Lycée Al Qods|ECT|1ère année|Français;Lycée Al Qods;ECT;1ère année;Français;Tanger
+Lycée Al Qods|ECT|1ère année|Anglais;Lycée Al Qods;ECT;1ère année;Anglais;Tanger
+Lycée Al Qods|ECT|2ème année|Mathématiques;Lycée Al Qods;ECT;2ème année;Mathématiques;Tanger
+Lycée Al Qods|ECT|2ème année|Physique;Lycée Al Qods;ECT;2ème année;Physique;Tanger
+Lycée Al Qods|ECT|2ème année|traduction;Lycée Al Qods;ECT;2ème année;traduction;Tanger
+Lycée Ribat|TSI|1ère année|Physique;Lycée Ribat;TSI;1ère année;Physique;Meknès
+Lycée Ribat|TSI|1ère année|Français;Lycée Ribat;TSI;1ère année;Français;Meknès
+Lycée Ribat|TSI|1ère année|Anglais;Lycée Ribat;TSI;1ère année;Anglais;Meknès
+Lycée Ribat|TSI|1ère année|Informatique;Lycée Ribat;TSI;1ère année;Informatique;Meknès
+Lycée Ribat|TSI|2ème année|Physique;Lycée Ribat;TSI;2ème année;Physique;Meknès
+Lycée Ribat|TSI|2ème année|SI;Lycée Ribat;TSI;2ème année;SI;Meknès
+Lycée Ribat|ECS|1ère année|Chimie;Lycée Ribat;ECS;1ère année;Chimie;Meknès
+Lycée Ribat|ECS|1ère année|Informatique;Lycée Ribat;ECS;1ère année;Informatique;Meknès
+Lycée Ribat|ECS|1ère année|SI;Lycée Ribat;ECS;1ère année;SI;Meknès
+Lycée Ribat|ECS|2ème année|Français;Lycée Ribat;ECS;2ème année;Français;Meknès
+Lycée Ribat|ECS|2ème année|traduction;Lycée Ribat;ECS;2ème année;traduction;Meknès
+Lycée Ribat|ECT|1ère année|Chimie;Lycée Ribat;ECT;1ère année;Chimie;Meknès
+Lycée Ribat|ECT|1ère année|traduction;Lycée Ribat;ECT;1ère année;traduction;Meknès
+Lycée Ribat|ECT|2ème année|Physique;Lycée Ribat;ECT;2ème année;Physique;Meknès
+Lycée Ribat|ECT|2ème année|Chimie;Lycée Ribat;ECT;2ème année;Chimie;Meknès
+Lycée Ribat|ECT|2ème année|Français;Lycée Ribat;ECT;2ème année;Français;Meknès
+Lycée Ribat|ECT|2ème année|Anglais;Lycée Ribat;ECT;2ème année;Anglais;Meknès
+Lycée Ribat|ECT|2ème année|traduction;Lycée Ribat;ECT;2ème année;traduction;Meknès
+Lycée Ibn Sina|MP|1ère année|Mathématiques;Lycée Ibn Sina;MP;1ère année;Mathématiques;Rabat
+Lycée Ibn Sina|MP|1ère année|Chimie;Lycée Ibn Sina;MP;1ère année;Chimie;Rabat
+Lycée Ibn Sina|MP|1ère année|traduction;Lycée Ibn Sina;MP;1ère année;traduction;Rabat
+Lycée Ibn Sina|MP|2ème année|Mathématiques;Lycée Ibn Sina;MP;2ème année;Mathématiques;Rabat
+Lycée Ibn Sina|MP|2ème année|Chimie;Lycée Ibn Sina;MP;2ème année;Chimie;Rabat
+Lycée Ibn Sina|MP|2ème année|Anglais;Lycée Ibn Sina;MP;2ème année;Anglais;Rabat
+Lycée Ibn Sina|TSI|1ère année|Chimie;Lycée Ibn Sina;TSI;1ère année;Chimie;Rabat
+Lycée Ibn Sina|TSI|1ère année|Informatique;Lycée Ibn Sina;TSI;1ère année;Informatique;Rabat
+Lycée Ibn Sina|TSI|2ème année|Chimie;Lycée Ibn Sina;TSI;2ème année;Chimie;Rabat
+Lycée Ibn Sina|TSI|2ème année|Informatique;Lycée Ibn Sina;TSI;2ème année;Informatique;Rabat
+Lycée Ibn Sina|TSI|2ème année|traduction;Lycée Ibn Sina;TSI;2ème année;traduction;Rabat
+Lycée Ibn Sina|ECT|1ère année|Mathématiques;Lycée Ibn Sina;ECT;1ère année;Mathématiques;Rabat
+Lycée Ibn Sina|ECT|1ère année|Physique;Lycée Ibn Sina;ECT;1ère année;Physique;Rabat
+Lycée Ibn Sina|ECT|2ème année|Français;Lycée Ibn Sina;ECT;2ème année;Français;Rabat
+Lycée Ibn Sina|ECT|2ème année|Anglais;Lycée Ibn Sina;ECT;2ème année;Anglais;Rabat
+Lycée Ibn Sina|ECS|1ère année|Physique;Lycée Ibn Sina;ECS;1ère année;Physique;Rabat
+Lycée Ibn Sina|ECS|1ère année|Anglais;Lycée Ibn Sina;ECS;1ère année;Anglais;Rabat
+Lycée Ibn Sina|ECS|1ère année|Informatique;Lycée Ibn Sina;ECS;1ère année;Informatique;Rabat
+Lycée Ibn Sina|ECS|2ème année|traduction;Lycée Ibn Sina;ECS;2ème année;traduction;Rabat
+Lycée Ibn Sina|PSI|1ère année|Chimie;Lycée Ibn Sina;PSI;1ère année;Chimie;Rabat
+Lycée Ibn Sina|PSI|1ère année|Informatique;Lycée Ibn Sina;PSI;1ère année;Informatique;Rabat
+Lycée Ibn Sina|PSI|2ème année|Physique;Lycée Ibn Sina;PSI;2ème année;Physique;Rabat
+Lycée Ibn Sina|PSI|2ème année|Chimie;Lycée Ibn Sina;PSI;2ème année;Chimie;Rabat
+Lycée Ibn Sina|PSI|2ème année|Français;Lycée Ibn Sina;PSI;2ème année;Français;Rabat
+Lycée Al Khawarizmi|MP|1ère année|Physique;Lycée Al Khawarizmi;MP;1ère année;Physique;Kénitra
+Lycée Al Khawarizmi|MP|1ère année|Français;Lycée Al Khawarizmi;MP;1ère année;Français;Kénitra
+Lycée Al Khawarizmi|MP|1ère année|Anglais;Lycée Al Khawarizmi;MP;1ère année;Anglais;Kénitra
+Lycée Al Khawarizmi|MP|1ère année|Informatique;Lycée Al Khawarizmi;MP;1ère année;Informatique;Kénitra
+Lycée Al Khawarizmi|MP|2ème année|Mathématiques;Lycée Al Khawarizmi;MP;2ème année;Mathématiques;Kénitra
+Lycée Al Khawarizmi|MP|2ème année|Physique;Lycée Al Khawarizmi;MP;2ème année;Physique;Kénitra
+Lycée Al Khawarizmi|MP|2ème année|Chimie;Lycée Al Khawarizmi;MP;2ème année;Chimie;Kénitra
+Lycée Al Khawarizmi|MP|2ème année|Français;Lycée Al Khawarizmi;MP;2ème année;Français;Kénitra
+Lycée Al Khawarizmi|MP|2ème année|traduction;Lycée Al Khawarizmi;MP;2ème année;traduction;Kénitra
+Lycée Al Khawarizmi|PSI|1ère année|Mathématiques;Lycée Al Khawarizmi;PSI;1ère année;Mathématiques;Kénitra
+Lycée Al Khawarizmi|PSI|1ère année|Physique;Lycée Al Khawarizmi;PSI;1ère année;Physique;Kénitra
+Lycée Al Khawarizmi|PSI|1ère année|Informatique;Lycée Al Khawarizmi;PSI;1ère année;Informatique;Kénitra
+Lycée Al Khawarizmi|PSI|1ère année|traduction;Lycée Al Khawarizmi;PSI;1ère année;traduction;Kénitra
+Lycée Al Khawarizmi|PSI|1ère année|SI;Lycée Al Khawarizmi;PSI;1ère année;SI;Kénitra
+Lycée Al Khawarizmi|PSI|2ème année|Physique;Lycée Al Khawarizmi;PSI;2ème année;Physique;Kénitra
+Lycée Al Khawarizmi|PSI|2ème année|Anglais;Lycée Al Khawarizmi;PSI;2ème année;Anglais;Kénitra
+Lycée Al Khawarizmi|PSI|2ème année|Informatique;Lycée Al Khawarizmi;PSI;2ème année;Informatique;Kénitra
+Lycée Al Khawarizmi|PSI|2ème année|SI;Lycée Al Khawarizmi;PSI;2ème année;SI;Kénitra
+Lycée Al Khawarizmi|ECT|1ère année|Physique;Lycée Al Khawarizmi;ECT;1ère année;Physique;Kénitra
+Lycée Al Khawarizmi|ECT|1ère année|Anglais;Lycée Al Khawarizmi;ECT;1ère année;Anglais;Kénitra
+Lycée Al Khawarizmi|ECT|1ère année|SI;Lycée Al Khawarizmi;ECT;1ère année;SI;Kénitra
+Lycée Al Khawarizmi|ECT|2ème année|Chimie;Lycée Al Khawarizmi;ECT;2ème année;Chimie;Kénitra
+Lycée Al Khawarizmi|ECT|2ème année|Français;Lycée Al Khawarizmi;ECT;2ème année;Français;Kénitra
+Lycée Al Khawarizmi|ECS|1ère année|Informatique;Lycée Al Khawarizmi;ECS;1ère année;Informatique;Kénitra
+Lycée Al Khawarizmi|ECS|1ère année|SI;Lycée Al Khawarizmi;ECS;1ère année;SI;Kénitra
+Lycée Al Khawarizmi|ECS|2ème année|Chimie;Lycée Al Khawarizmi;ECS;2ème année;Chimie;Kénitra
+Lycée Al Khawarizmi|ECS|2ème année|Anglais;Lycée Al Khawarizmi;ECS;2ème année;Anglais;Kénitra
+Lycée Al Khawarizmi|ECS|2ème année|Informatique;Lycée Al Khawarizmi;ECS;2ème année;Informatique;Kénitra
+Lycée Al Khawarizmi|ECS|2ème année|SI;Lycée Al Khawarizmi;ECS;2ème année;SI;Kénitra
+Lycée Al Khawarizmi|TSI|1ère année|Mathématiques;Lycée Al Khawarizmi;TSI;1ère année;Mathématiques;Kénitra
+Lycée Al Khawarizmi|TSI|1ère année|Physique;Lycée Al Khawarizmi;TSI;1ère année;Physique;Kénitra
+Lycée Al Khawarizmi|TSI|2ème année|Mathématiques;Lycée Al Khawarizmi;TSI;2ème année;Mathématiques;Kénitra
+Lycée Al Khawarizmi|TSI|2ème année|Informatique;Lycée Al Khawarizmi;TSI;2ème année;Informatique;Kénitra
+Lycée Al Khawarizmi|TSI|2ème année|traduction;Lycée Al Khawarizmi;TSI;2ème année;traduction;Kénitra
+Lycée Al Khawarizmi|TSI|2ème année|SI;Lycée Al Khawarizmi;TSI;2ème année;SI;Kénitra
+Lycée Saadi|ECT|1ère année|Anglais;Lycée Saadi;ECT;1ère année;Anglais;Oujda
+Lycée Saadi|ECT|1ère année|Informatique;Lycée Saadi;ECT;1ère année;Informatique;Oujda
+Lycée Saadi|ECT|2ème année|Français;Lycée Saadi;ECT;2ème année;Français;Oujda
+Lycée Saadi|ECT|2ème année|Anglais;Lycée Saadi;ECT;2ème année;Anglais;Oujda
+Lycée Saadi|ECT|2ème année|traduction;Lycée Saadi;ECT;2ème année;traduction;Oujda
+Lycée Saadi|ECT|2ème année|SI;Lycée Saadi;ECT;2ème année;SI;Oujda
+Lycée Saadi|TSI|1ère année|Physique;Lycée Saadi;TSI;1ère année;Physique;Oujda
+Lycée Saadi|TSI|1ère année|Français;Lycée Saadi;TSI;1ère année;Français;Oujda
+Lycée Saadi|TSI|2ème année|Physique;Lycée Saadi;TSI;2ème année;Physique;Oujda
+Lycée Saadi|TSI|2ème année|Français;Lycée Saadi;TSI;2ème année;Français;Oujda
+Lycée Saadi|TSI|2ème année|Anglais;Lycée Saadi;TSI;2ème année;Anglais;Oujda
+Lycée Saadi|TSI|2ème année|traduction;Lycée Saadi;TSI;2ème année;traduction;Oujda
+Lycée Saadi|TSI|2ème année|SI;Lycée Saadi;TSI;2ème année;SI;Oujda
+Lycée Saadi|MP|1ère année|Mathématiques;Lycée Saadi;MP;1ère année;Mathématiques;Oujda
+Lycée Saadi|MP|1ère année|Français;Lycée Saadi;MP;1ère année;Français;Oujda
+Lycée Saadi|MP|1ère année|traduction;Lycée Saadi;MP;1ère année;traduction;Oujda
+Lycée Saadi|MP|1ère année|SI;Lycée Saadi;MP;1ère année;SI;Oujda
+Lycée Saadi|MP|2ème année|Mathématiques;Lycée Saadi;MP;2ème année;Mathématiques;Oujda
+Lycée Saadi|MP|2ème année|Physique;Lycée Saadi;MP;2ème année;Physique;Oujda
+Lycée Saadi|MP|2ème année|Chimie;Lycée Saadi;MP;2ème année;Chimie;Oujda
+Lycée Saadi|ECS|1ère année|Mathématiques;Lycée Saadi;ECS;1ère année;Mathématiques;Oujda
+Lycée Saadi|ECS|1ère année|Informatique;Lycée Saadi;ECS;1ère année;Informatique;Oujda
+Lycée Saadi|ECS|2ème année|traduction;Lycée Saadi;ECS;2ème année;traduction;Oujda
+Lycée Oued|ECT|1ère année|Mathématiques;Lycée Oued;ECT;1ère année;Mathématiques;Tanger
+Lycée Oued|ECT|1ère année|traduction;Lycée Oued;ECT;1ère année;traduction;Tanger
+Lycée Oued|ECT|1ère année|SI;Lycée Oued;ECT;1ère année;SI;Tanger
+Lycée Oued|ECT|2ème année|Mathématiques;Lycée Oued;ECT;2ème année;Mathématiques;Tanger
+Lycée Oued|ECT|2ème année|Physique;Lycée Oued;ECT;2ème année;Physique;Tanger
+Lycée Oued|ECT|2ème année|Chimie;Lycée Oued;ECT;2ème année;Chimie;Tanger
+Lycée Oued|ECT|2ème année|Français;Lycée Oued;ECT;2ème année;Français;Tanger
+Lycée Oued|ECT|2ème année|SI;Lycée Oued;ECT;2ème année;SI;Tanger
+Lycée Oued|TSI|1ère année|Anglais;Lycée Oued;TSI;1ère année;Anglais;Tanger
+Lycée Oued|TSI|1ère année|Informatique;Lycée Oued;TSI;1ère année;Informatique;Tanger
+Lycée Oued|TSI|1ère année|traduction;Lycée Oued;TSI;1ère année;traduction;Tanger
+Lycée Oued|TSI|1ère année|SI;Lycée Oued;TSI;1ère année;SI;Tanger
+Lycée Oued|TSI|2ème année|Mathématiques;Lycée Oued;TSI;2ème année;Mathématiques;Tanger
+Lycée Oued|TSI|2ème année|Anglais;Lycée Oued;TSI;2ème année;Anglais;Tanger
+Lycée Oued|TSI|2ème année|Informatique;Lycée Oued;TSI;2ème année;Informatique;Tanger
+Lycée Oued|TSI|2ème année|SI;Lycée Oued;TSI;2ème année;SI;Tanger
+Lycée Oued|PSI|1ère année|Physique;Lycée Oued;PSI;1ère année;Physique;Tanger
+Lycée Oued|PSI|1ère année|Français;Lycée Oued;PSI;1ère année;Français;Tanger
+Lycée Oued|PSI|1ère année|traduction;Lycée Oued;PSI;1ère année;traduction;Tanger
+Lycée Oued|PSI|1ère année|SI;Lycée Oued;PSI;1ère année;SI;Tanger
+Lycée Oued|PSI|2ème année|Chimie;Lycée Oued;PSI;2ème année;Chimie;Tanger
+Lycée Oued|PSI|2ème année|Français;Lycée Oued;PSI;2ème année;Français;Tanger
+Lycée Oued|PSI|2ème année|Informatique;Lycée Oued;PSI;2ème année;Informatique;Tanger
+Lycée Oued|PSI|2ème année|SI;Lycée Oued;PSI;2ème année;SI;Tanger
+Lycée Tadla|ECS|1ère année|Informatique;Lycée Tadla;ECS;1ère année;Informatique;Tétouan
+Lycée Tadla|ECS|1ère année|traduction;Lycée Tadla;ECS;1ère année;traduction;Tétouan
+Lycée Tadla|ECS|2ème année|Français;Lycée Tadla;ECS;2ème année;Français;Tétouan
+Lycée Tadla|ECT|1ère année|Mathématiques;Lycée Tadla;ECT;1ère année;Mathématiques;Tétouan
+Lycée Tadla|ECT|1ère année|Physique;Lycée Tadla;ECT;1ère année;Physique;Tétouan
+Lycée Tadla|ECT|1ère année|Français;Lycée Tadla;ECT;1ère année;Français;Tétouan
+Lycée Tadla|ECT|1ère année|Anglais;Lycée Tadla;ECT;1ère année;Anglais;Tétouan
+Lycée Tadla|ECT|1ère année|traduction;Lycée Tadla;ECT;1ère année;traduction;Tétouan
+Lycée Tadla|ECT|2ème année|Physique;Lycée Tadla;ECT;2ème année;Physique;Tétouan
+Lycée Tadla|ECT|2ème année|Chimie;Lycée Tadla;ECT;2ème année;Chimie;Tétouan
+Lycée Tadla|ECT|2ème année|Français;Lycée Tadla;ECT;2ème année;Français;Tétouan
+Lycée Tadla|TSI|1ère année|Chimie;Lycée Tadla;TSI;1ère année;Chimie;Tétouan
+Lycée Tadla|TSI|1ère année|Informatique;Lycée Tadla;TSI;1ère année;Informatique;Tétouan
+Lycée Tadla|TSI|1ère année|traduction;Lycée Tadla;TSI;1ère année;traduction;Tétouan
+Lycée Tadla|TSI|2ème année|Chimie;Lycée Tadla;TSI;2ème année;Chimie;Tétouan
+Lycée Tadla|TSI|2ème année|Français;Lycée Tadla;TSI;2ème année;Français;Tétouan
+Lycée Tadla|TSI|2ème année|Anglais;Lycée Tadla;TSI;2ème année;Anglais;Tétouan
+Lycée Tadla|TSI|2ème année|Informatique;Lycée Tadla;TSI;2ème année;Informatique;Tétouan
+Lycée Tadla|MP|1ère année|Physique;Lycée Tadla;MP;1ère année;Physique;Tétouan
+Lycée Tadla|MP|1ère année|traduction;Lycée Tadla;MP;1ère année;traduction;Tétouan
+Lycée Tadla|MP|2ème année|Chimie;Lycée Tadla;MP;2ème année;Chimie;Tétouan
+Lycée Tadla|MP|2ème année|SI;Lycée Tadla;MP;2ème année;SI;Tétouan
+Lycée Sahara|ECT|1ère année|Français;Lycée Sahara;ECT;1ère année;Français;Rabat
+Lycée Sahara|ECT|1ère année|traduction;Lycée Sahara;ECT;1ère année;traduction;Rabat
+Lycée Sahara|ECT|2ème année|Français;Lycée Sahara;ECT;2ème année;Français;Rabat
+Lycée Sahara|ECT|2ème année|Anglais;Lycée Sahara;ECT;2ème année;Anglais;Rabat
+Lycée Sahara|ECT|2ème année|SI;Lycée Sahara;ECT;2ème année;SI;Rabat
+Lycée Sahara|TSI|1ère année|Physique;Lycée Sahara;TSI;1ère année;Physique;Rabat
+Lycée Sahara|TSI|1ère année|Anglais;Lycée Sahara;TSI;1ère année;Anglais;Rabat
+Lycée Sahara|TSI|1ère année|Informatique;Lycée Sahara;TSI;1ère année;Informatique;Rabat
+Lycée Sahara|TSI|1ère année|SI;Lycée Sahara;TSI;1ère année;SI;Rabat
+Lycée Sahara|TSI|2ème année|Mathématiques;Lycée Sahara;TSI;2ème année;Mathématiques;Rabat
+Lycée Sahara|TSI|2ème année|Français;Lycée Sahara;TSI;2ème année;Français;Rabat
+Lycée Sahara|TSI|2ème année|SI;Lycée Sahara;TSI;2ème année;SI;Rabat
+Lycée Sahara|PSI|1ère année|Mathématiques;Lycée Sahara;PSI;1ère année;Mathématiques;Rabat
+Lycée Sahara|PSI|1ère année|Physique;Lycée Sahara;PSI;1ère année;Physique;Rabat
+Lycée Sahara|PSI|1ère année|Français;Lycée Sahara;PSI;1ère année;Français;Rabat
+Lycée Sahara|PSI|2ème année|Physique;Lycée Sahara;PSI;2ème année;Physique;Rabat
+Lycée Sahara|PSI|2ème année|Chimie;Lycée Sahara;PSI;2ème année;Chimie;Rabat
+Lycée Rif|TSI|1ère année|Physique;Lycée Rif;TSI;1ère année;Physique;Marrakech
+Lycée Rif|TSI|1ère année|Chimie;Lycée Rif;TSI;1ère année;Chimie;Marrakech
+Lycée Rif|TSI|1ère année|Informatique;Lycée Rif;TSI;1ère année;Informatique;Marrakech
+Lycée Rif|TSI|2ème année|Informatique;Lycée Rif;TSI;2ème année;Informatique;Marrakech
+Lycée Rif|TSI|2ème année|traduction;Lycée Rif;TSI;2ème année;traduction;Marrakech
+Lycée Rif|TSI|2ème année|SI;Lycée Rif;TSI;2ème année;SI;Marrakech
+Lycée Rif|ECT|1ère année|Mathématiques;Lycée Rif;ECT;1ère année;Mathématiques;Marrakech
+Lycée Rif|ECT|1ère année|Anglais;Lycée Rif;ECT;1ère année;Anglais;Marrakech
+Lycée Rif|ECT|2ème année|Mathématiques;Lycée Rif;ECT;2ème année;Mathématiques;Marrakech
+Lycée Rif|ECT|2ème année|Anglais;Lycée Rif;ECT;2ème année;Anglais;Marrakech
+Lycée Rif|ECT|2ème année|Informatique;Lycée Rif;ECT;2ème année;Informatique;Marrakech
+Lycée Rif|ECT|2ème année|SI;Lycée Rif;ECT;2ème année;SI;Marrakech
+Lycée Rif|PSI|1ère année|Mathématiques;Lycée Rif;PSI;1ère année;Mathématiques;Marrakech
+Lycée Rif|PSI|1ère année|Français;Lycée Rif;PSI;1ère année;Français;Marrakech
+Lycée Rif|PSI|1ère année|Anglais;Lycée Rif;PSI;1ère année;Anglais;Marrakech
+Lycée Rif|PSI|1ère année|Informatique;Lycée Rif;PSI;1ère année;Informatique;Marrakech
+Lycée Rif|PSI|2ème année|Mathématiques;Lycée Rif;PSI;2ème année;Mathématiques;Marrakech
+Lycée Rif|PSI|2ème année|Physique;Lycée Rif;PSI;2ème année;Physique;Marrakech
+Lycée Rif|PSI|2ème année|Chimie;Lycée Rif;PSI;2ème année;Chimie;Marrakech
+Lycée Rif|PSI|2ème année|Français;Lycée Rif;PSI;2ème année;Français;Marrakech
+Lycée Rif|PSI|2ème année|Informatique;Lycée Rif;PSI;2ème année;Informatique;Marrakech
+Lycée Rif|MP|1ère année|Physique;Lycée Rif;MP;1ère année;Physique;Marrakech
+Lycée Rif|MP|1ère année|Chimie;Lycée Rif;MP;1ère année;Chimie;Marrakech
+Lycée Rif|MP|1ère année|Anglais;Lycée Rif;MP;1ère année;Anglais;Marrakech
+Lycée Rif|MP|1ère année|SI;Lycée Rif;MP;1ère année;SI;Marrakech
+Lycée Rif|MP|2ème année|Physique;Lycée Rif;MP;2ème année;Physique;Marrakech
+Lycée Rif|MP|2ème année|Chimie;Lycée Rif;MP;2ème année;Chimie;Marrakech
+Lycée Rif|MP|2ème année|Français;Lycée Rif;MP;2ème année;Français;Marrakech
+Lycée Rif|MP|2ème année|SI;Lycée Rif;MP;2ème année;SI;Marrakech
+Lycée Rif|ECS|1ère année|Mathématiques;Lycée Rif;ECS;1ère année;Mathématiques;Marrakech
+Lycée Rif|ECS|1ère année|Anglais;Lycée Rif;ECS;1ère année;Anglais;Marrakech
+Lycée Rif|ECS|1ère année|SI;Lycée Rif;ECS;1ère année;SI;Marrakech
+Lycée Rif|ECS|2ème année|Mathématiques;Lycée Rif;ECS;2ème année;Mathématiques;Marrakech
+Lycée Rif|ECS|2ème année|Chimie;Lycée Rif;ECS;2ème année;Chimie;Marrakech
+Lycée Rif|ECS|2ème année|Français;Lycée Rif;ECS;2ème année;Français;Marrakech
+Lycée Rif|ECS|2ème année|traduction;Lycée Rif;ECS;2ème année;traduction;Marrakech
+Lycée Moulay Youssef|MP|1ère année|Physique;Lycée Moulay Youssef;MP;1ère année;Physique;Kénitra
+Lycée Moulay Youssef|MP|1ère année|Anglais;Lycée Moulay Youssef;MP;1ère année;Anglais;Kénitra
+Lycée Moulay Youssef|MP|1ère année|SI;Lycée Moulay Youssef;MP;1ère année;SI;Kénitra
+Lycée Moulay Youssef|MP|2ème année|Mathématiques;Lycée Moulay Youssef;MP;2ème année;Mathématiques;Kénitra
+Lycée Moulay Youssef|MP|2ème année|Physique;Lycée Moulay Youssef;MP;2ème année;Physique;Kénitra
+Lycée Moulay Youssef|MP|2ème année|Français;Lycée Moulay Youssef;MP;2ème année;Français;Kénitra
+Lycée Moulay Youssef|MP|2ème année|Anglais;Lycée Moulay Youssef;MP;2ème année;Anglais;Kénitra
+Lycée Moulay Youssef|TSI|1ère année|Chimie;Lycée Moulay Youssef;TSI;1ère année;Chimie;Kénitra
+Lycée Moulay Youssef|TSI|1ère année|traduction;Lycée Moulay Youssef;TSI;1ère année;traduction;Kénitra
+Lycée Moulay Youssef|TSI|2ème année|Mathématiques;Lycée Moulay Youssef;TSI;2ème année;Mathématiques;Kénitra
+Lycée Moulay Youssef|TSI|2ème année|Chimie;Lycée Moulay Youssef;TSI;2ème année;Chimie;Kénitra
+Lycée Moulay Youssef|TSI|2ème année|Informatique;Lycée Moulay Youssef;TSI;2ème année;Informatique;Kénitra
+Lycée Moulay Youssef|TSI|2ème année|SI;Lycée Moulay Youssef;TSI;2ème année;SI;Kénitra
+Lycée Moulay Youssef|PSI|1ère année|Mathématiques;Lycée Moulay Youssef;PSI;1ère année;Mathématiques;Kénitra
+Lycée Moulay Youssef|PSI|1ère année|Physique;Lycée Moulay Youssef;PSI;1ère année;Physique;Kénitra
+Lycée Moulay Youssef|PSI|1ère année|Chimie;Lycée Moulay Youssef;PSI;1ère année;Chimie;Kénitra
+Lycée Moulay Youssef|PSI|2ème année|Mathématiques;Lycée Moulay Youssef;PSI;2ème année;Mathématiques;Kénitra
+Lycée Moulay Youssef|PSI|2ème année|Physique;Lycée Moulay Youssef;PSI;2ème année;Physique;Kénitra
+Lycée Moulay Youssef|PSI|2ème année|Chimie;Lycée Moulay Youssef;PSI;2ème année;Chimie;Kénitra
+Lycée Moulay Youssef|PSI|2ème année|Anglais;Lycée Moulay Youssef;PSI;2ème année;Anglais;Kénitra
+Lycée Moulay Youssef|PSI|2ème année|Informatique;Lycée Moulay Youssef;PSI;2ème année;Informatique;Kénitra
+Lycée Moulay Youssef|ECT|1ère année|Mathématiques;Lycée Moulay Youssef;ECT;1ère année;Mathématiques;Kénitra
+Lycée Moulay Youssef|ECT|1ère année|Physique;Lycée Moulay Youssef;ECT;1ère année;Physique;Kénitra
+Lycée Moulay Youssef|ECT|1ère année|Chimie;Lycée Moulay Youssef;ECT;1ère année;Chimie;Kénitra
+Lycée Moulay Youssef|ECT|1ère année|Informatique;Lycée Moulay Youssef;ECT;1ère année;Informatique;Kénitra
+Lycée Moulay Youssef|ECT|1ère année|SI;Lycée Moulay Youssef;ECT;1ère année;SI;Kénitra
+Lycée Moulay Youssef|ECT|2ème année|Mathématiques;Lycée Moulay Youssef;ECT;2ème année;Mathématiques;Kénitra
+Lycée Moulay Youssef|ECT|2ème année|Chimie;Lycée Moulay Youssef;ECT;2ème année;Chimie;Kénitra
+Lycée Moulay Youssef|ECT|2ème année|Anglais;Lycée Moulay Youssef;ECT;2ème année;Anglais;Kénitra
+Lycée Moulay Youssef|ECT|2ème année|SI;Lycée Moulay Youssef;ECT;2ème année;SI;Kénitra
+Lycée Moulay Youssef|ECS|1ère année|Mathématiques;Lycée Moulay Youssef;ECS;1ère année;Mathématiques;Kénitra
+Lycée Moulay Youssef|ECS|1ère année|Chimie;Lycée Moulay Youssef;ECS;1ère année;Chimie;Kénitra
+Lycée Moulay Youssef|ECS|1ère année|Français;Lycée Moulay Youssef;ECS;1ère année;Français;Kénitra
+Lycée Moulay Youssef|ECS|1ère année|SI;Lycée Moulay Youssef;ECS;1ère année;SI;Kénitra
+Lycée Moulay Youssef|ECS|2ème année|Mathématiques;Lycée Moulay Youssef;ECS;2ème année;Mathématiques;Kénitra
+Lycée Moulay Youssef|ECS|2ème année|Français;Lycée Moulay Youssef;ECS;2ème année;Français;Kénitra
+Lycée Moulay Youssef|ECS|2ème année|Anglais;Lycée Moulay Youssef;ECS;2ème année;Anglais;Kénitra
+Lycée Anfa|MP|1ère année|Mathématiques;Lycée Anfa;MP;1ère année;Mathématiques;Casablanca
+Lycée Anfa|MP|1ère année|Physique;Lycée Anfa;MP;1ère année;Physique;Casablanca
+Lycée Anfa|MP|1ère année|Informatique;Lycée Anfa;MP;1ère année;Informatique;Casablanca
+Lycée Anfa|MP|2ème année|Physique;Lycée Anfa;MP;2ème année;Physique;Casablanca
+Lycée Anfa|MP|2ème année|Français;Lycée Anfa;MP;2ème année;Français;Casablanca
+Lycée Anfa|MP|2ème année|traduction;Lycée Anfa;MP;2ème année;traduction;Casablanca
+Lycée Anfa|ECS|1ère année|Chimie;Lycée Anfa;ECS;1ère année;Chimie;Casablanca
+Lycée Anfa|ECS|1ère année|Français;Lycée Anfa;ECS;1ère année;Français;Casablanca
+Lycée Anfa|ECS|1ère année|SI;Lycée Anfa;ECS;1ère année;SI;Casablanca
+Lycée Anfa|ECS|2ème année|Mathématiques;Lycée Anfa;ECS;2ème année;Mathématiques;Casablanca
+Lycée Anfa|ECS|2ème année|SI;Lycée Anfa;ECS;2ème année;SI;Casablanca
+Lycée Anfa|PSI|1ère année|Anglais;Lycée Anfa;PSI;1ère année;Anglais;Casablanca
+Lycée Anfa|PSI|1ère année|SI;Lycée Anfa;PSI;1ère année;SI;Casablanca
+Lycée Anfa|PSI|2ème année|Mathématiques;Lycée Anfa;PSI;2ème année;Mathématiques;Casablanca
+Lycée Anfa|PSI|2ème année|Chimie;Lycée Anfa;PSI;2ème année;Chimie;Casablanca
+Lycée Anfa|PSI|2ème année|Anglais;Lycée Anfa;PSI;2ème année;Anglais;Casablanca
+Lycée Anfa|PSI|2ème année|SI;Lycée Anfa;PSI;2ème année;SI;Casablanca
+Lycée Anfa|TSI|1ère année|Informatique;Lycée Anfa;TSI;1ère année;Informatique;Casablanca
+Lycée Anfa|TSI|1ère année|traduction;Lycée Anfa;TSI;1ère année;traduction;Casablanca
+Lycée Anfa|TSI|1ère année|SI;Lycée Anfa;TSI;1ère année;SI;Casablanca
+Lycée Anfa|TSI|2ème année|Physique;Lycée Anfa;TSI;2ème année;Physique;Casablanca
+Lycée Anfa|TSI|2ème année|Français;Lycée Anfa;TSI;2ème année;Français;Casablanca
+Lycée Anfa|TSI|2ème année|SI;Lycée Anfa;TSI;2ème année;SI;Casablanca
+Lycée Bouregreg|MP|1ère année|Mathématiques;Lycée Bouregreg;MP;1ère année;Mathématiques;Fès
+Lycée Bouregreg|MP|1ère année|Physique;Lycée Bouregreg;MP;1ère année;Physique;Fès
+Lycée Bouregreg|MP|1ère année|Informatique;Lycée Bouregreg;MP;1ère année;Informatique;Fès
+Lycée Bouregreg|MP|2ème année|Mathématiques;Lycée Bouregreg;MP;2ème année;Mathématiques;Fès
+Lycée Bouregreg|MP|2ème année|Physique;Lycée Bouregreg;MP;2ème année;Physique;Fès
+Lycée Bouregreg|MP|2ème année|Français;Lycée Bouregreg;MP;2ème année;Français;Fès
+Lycée Bouregreg|MP|2ème année|Anglais;Lycée Bouregreg;MP;2ème année;Anglais;Fès
+Lycée Bouregreg|PSI|1ère année|Mathématiques;Lycée Bouregreg;PSI;1ère année;Mathématiques;Fès
+Lycée Bouregreg|PSI|1ère année|Physique;Lycée Bouregreg;PSI;1ère année;Physique;Fès
+Lycée Bouregreg|PSI|1ère année|traduction;Lycée Bouregreg;PSI;1ère année;traduction;Fès
+Lycée Bouregreg|PSI|2ème année|Anglais;Lycée Bouregreg;PSI;2ème année;Anglais;Fès
+Lycée Bouregreg|PSI|2ème année|Informatique;Lycée Bouregreg;PSI;2ème année;Informatique;Fès
+Lycée Bouregreg|PSI|2ème année|traduction;Lycée Bouregreg;PSI;2ème année;traduction;Fès
+Lycée Bouregreg|TSI|1ère année|Physique;Lycée Bouregreg;TSI;1ère année;Physique;Fès
+Lycée Bouregreg|TSI|1ère année|Anglais;Lycée Bouregreg;TSI;1ère année;Anglais;Fès
+Lycée Bouregreg|TSI|1ère année|Informatique;Lycée Bouregreg;TSI;1ère année;Informatique;Fès
+Lycée Bouregreg|TSI|1ère année|traduction;Lycée Bouregreg;TSI;1ère année;traduction;Fès
+Lycée Bouregreg|TSI|2ème année|Mathématiques;Lycée Bouregreg;TSI;2ème année;Mathématiques;Fès
+Lycée Bouregreg|TSI|2ème année|Chimie;Lycée Bouregreg;TSI;2ème année;Chimie;Fès
+Lycée Bouregreg|TSI|2ème année|Français;Lycée Bouregreg;TSI;2ème année;Français;Fès
+Lycée Bouregreg|TSI|2ème année|Informatique;Lycée Bouregreg;TSI;2ème année;Informatique;Fès
+Lycée Tiznit|TSI|1ère année|Physique;Lycée Tiznit;TSI;1ère année;Physique;Agadir
+Lycée Tiznit|TSI|1ère année|Français;Lycée Tiznit;TSI;1ère année;Français;Agadir
+Lycée Tiznit|TSI|1ère année|Anglais;Lycée Tiznit;TSI;1ère année;Anglais;Agadir
+Lycée Tiznit|TSI|2ème année|Informatique;Lycée Tiznit;TSI;2ème année;Informatique;Agadir
+Lycée Tiznit|TSI|2ème année|SI;Lycée Tiznit;TSI;2ème année;SI;Agadir
+Lycée Tiznit|ECS|1ère année|Mathématiques;Lycée Tiznit;ECS;1ère année;Mathématiques;Agadir
+Lycée Tiznit|ECS|1ère année|Chimie;Lycée Tiznit;ECS;1ère année;Chimie;Agadir
+Lycée Tiznit|ECS|1ère année|Français;Lycée Tiznit;ECS;1ère année;Français;Agadir
+Lycée Tiznit|ECS|1ère année|Anglais;Lycée Tiznit;ECS;1ère année;Anglais;Agadir
+Lycée Tiznit|ECS|1ère année|Informatique;Lycée Tiznit;ECS;1ère année;Informatique;Agadir
+Lycée Tiznit|ECS|2ème année|Physique;Lycée Tiznit;ECS;2ème année;Physique;Agadir
+Lycée Tiznit|ECS|2ème année|Chimie;Lycée Tiznit;ECS;2ème année;Chimie;Agadir
+Lycée Tiznit|ECS|2ème année|Anglais;Lycée Tiznit;ECS;2ème année;Anglais;Agadir
+Lycée Tiznit|ECS|2ème année|traduction;Lycée Tiznit;ECS;2ème année;traduction;Agadir
+Lycée Tiznit|ECS|2ème année|SI;Lycée Tiznit;ECS;2ème année;SI;Agadir
+Lycée Tiznit|MP|1ère année|Informatique;Lycée Tiznit;MP;1ère année;Informatique;Agadir
+Lycée Tiznit|MP|1ère année|traduction;Lycée Tiznit;MP;1ère année;traduction;Agadir
+Lycée Tiznit|MP|1ère année|SI;Lycée Tiznit;MP;1ère année;SI;Agadir
+Lycée Tiznit|MP|2ème année|Mathématiques;Lycée Tiznit;MP;2ème année;Mathématiques;Agadir
+Lycée Tiznit|PSI|1ère année|Chimie;Lycée Tiznit;PSI;1ère année;Chimie;Agadir
+Lycée Tiznit|PSI|1ère année|Anglais;Lycée Tiznit;PSI;1ère année;Anglais;Agadir
+Lycée Tiznit|PSI|1ère année|traduction;Lycée Tiznit;PSI;1ère année;traduction;Agadir
+Lycée Tiznit|PSI|2ème année|Français;Lycée Tiznit;PSI;2ème année;Français;Agadir
+Lycée Tiznit|PSI|2ème année|Anglais;Lycée Tiznit;PSI;2ème année;Anglais;Agadir
+Lycée Tiznit|PSI|2ème année|Informatique;Lycée Tiznit;PSI;2ème année;Informatique;Agadir
+Lycée Tiznit|PSI|2ème année|SI;Lycée Tiznit;PSI;2ème année;SI;Agadir
+Lycée Masira|ECS|1ère année|Mathématiques;Lycée Masira;ECS;1ère année;Mathématiques;Tétouan
+Lycée Masira|ECS|1ère année|Français;Lycée Masira;ECS;1ère année;Français;Tétouan
+Lycée Masira|ECS|2ème année|Physique;Lycée Masira;ECS;2ème année;Physique;Tétouan
+Lycée Masira|ECS|2ème année|Informatique;Lycée Masira;ECS;2ème année;Informatique;Tétouan
+Lycée Masira|ECS|2ème année|traduction;Lycée Masira;ECS;2ème année;traduction;Tétouan
+Lycée Masira|ECS|2ème année|SI;Lycée Masira;ECS;2ème année;SI;Tétouan
+Lycée Masira|MP|1ère année|Mathématiques;Lycée Masira;MP;1ère année;Mathématiques;Tétouan
+Lycée Masira|MP|1ère année|Physique;Lycée Masira;MP;1ère année;Physique;Tétouan
+Lycée Masira|MP|1ère année|Chimie;Lycée Masira;MP;1ère année;Chimie;Tétouan
+Lycée Masira|MP|1ère année|Français;Lycée Masira;MP;1ère année;Français;Tétouan
+Lycée Masira|MP|2ème année|Français;Lycée Masira;MP;2ème année;Français;Tétouan
+Lycée Masira|ECT|1ère année|Mathématiques;Lycée Masira;ECT;1ère année;Mathématiques;Tétouan
+Lycée Masira|ECT|1ère année|Chimie;Lycée Masira;ECT;1ère année;Chimie;Tétouan
+Lycée Masira|ECT|2ème année|Mathématiques;Lycée Masira;ECT;2ème année;Mathématiques;Tétouan
+Lycée Masira|ECT|2ème année|Chimie;Lycée Masira;ECT;2ème année;Chimie;Tétouan
+Lycée Masira|TSI|1ère année|Physique;Lycée Masira;TSI;1ère année;Physique;Tétouan
+Lycée Masira|TSI|1ère année|Anglais;Lycée Masira;TSI;1ère année;Anglais;Tétouan
+Lycée Masira|TSI|2ème année|Chimie;Lycée Masira;TSI;2ème année;Chimie;Tétouan
+Lycée Masira|TSI|2ème année|SI;Lycée Masira;TSI;2ème année;SI;Tétouan
+Lycée Masira|PSI|1ère année|Mathématiques;Lycée Masira;PSI;1ère année;Mathématiques;Tétouan
+Lycée Masira|PSI|1ère année|Physique;Lycée Masira;PSI;1ère année;Physique;Tétouan
+Lycée Masira|PSI|2ème année|Informatique;Lycée Masira;PSI;2ème année;Informatique;Tétouan
+Lycée Masira|PSI|2ème année|traduction;Lycée Masira;PSI;2ème année;traduction;Tétouan
+Lycée Medina|TSI|1ère année|traduction;Lycée Medina;TSI;1ère année;traduction;Tanger
+Lycée Medina|TSI|1ère année|SI;Lycée Medina;TSI;1ère année;SI;Tanger
+Lycée Medina|TSI|2ème année|Mathématiques;Lycée Medina;TSI;2ème année;Mathématiques;Tanger
+Lycée Medina|TSI|2ème année|Physique;Lycée Medina;TSI;2ème année;Physique;Tanger
+Lycée Medina|TSI|2ème année|SI;Lycée Medina;TSI;2ème année;SI;Tanger
+Lycée Medina|ECS|1ère année|Anglais;Lycée Medina;ECS;1ère année;Anglais;Tanger
+Lycée Medina|ECS|1ère année|SI;Lycée Medina;ECS;1ère année;SI;Tanger
+Lycée Medina|ECS|2ème année|Mathématiques;Lycée Medina;ECS;2ème année;Mathématiques;Tanger
+Lycée Medina|ECS|2ème année|Français;Lycée Medina;ECS;2ème année;Français;Tanger
+Lycée Medina|ECS|2ème année|Informatique;Lycée Medina;ECS;2ème année;Informatique;Tanger
+Lycée Medina|ECS|2ème année|SI;Lycée Medina;ECS;2ème année;SI;Tanger
+Lycée Medina|ECT|1ère année|Physique;Lycée Medina;ECT;1ère année;Physique;Tanger
+Lycée Medina|ECT|1ère année|Français;Lycée Medina;ECT;1ère année;Français;Tanger
+Lycée Medina|ECT|1ère année|Informatique;Lycée Medina;ECT;1ère année;Informatique;Tanger
+Lycée Medina|ECT|1ère année|SI;Lycée Medina;ECT;1ère année;SI;Tanger
+Lycée Medina|ECT|2ème année|Mathématiques;Lycée Medina;ECT;2ème année;Mathématiques;Tanger
+Lycée Medina|ECT|2ème année|Chimie;Lycée Medina;ECT;2ème année;Chimie;Tanger
+Lycée Medina|ECT|2ème année|Informatique;Lycée Medina;ECT;2ème année;Informatique;Tanger
+Lycée Medina|MP|1ère année|Physique;Lycée Medina;MP;1ère année;Physique;Tanger
+Lycée Medina|MP|1ère année|Français;Lycée Medina;MP;1ère année;Français;Tanger
+Lycée Medina|MP|1ère année|Informatique;Lycée Medina;MP;1ère année;Informatique;Tanger
+Lycée Medina|MP|1ère année|SI;Lycée Medina;MP;1ère année;SI;Tanger
+Lycée Medina|MP|2ème année|Mathématiques;Lycée Medina;MP;2ème année;Mathématiques;Tanger
+Lycée Medina|MP|2ème année|Français;Lycée Medina;MP;2ème année;Français;Tanger
+Lycée Medina|MP|2ème année|SI;Lycée Medina;MP;2ème année;SI;Tanger

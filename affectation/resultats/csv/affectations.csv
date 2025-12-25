@@ -1,0 +1,151 @@
+﻿prof_id;prof_nom;poste_id;etablissement;filiere;niveau;matiere;type
+P001;Salma Ouarzaz;Lycée Al Qods|TSI|1ère année|Physique;Lycée Al Qods;TSI;1ère année;Physique;Ancien
+P002;Youssef Mahmoud;Lycée Masira|ECS|2ème année|Chimie;Lycée Masira;ECS;2ème année;Chimie;Ancien
+P003;Fatima Choukri;Lycée Medina|ECS|1ère année|traduction;Lycée Medina;ECS;1ère année;traduction;Ancien
+P004;Samir Mansouri;Lycée El Fassi|ECS|1ère année|Physique;Lycée El Fassi;ECS;1ère année;Physique;Ancien
+P005;Walid Rifi;Lycée Atlas|TSI|1ère année|Chimie;Lycée Atlas;TSI;1ère année;Chimie;Ancien
+P006;Rachid Mansouri;Lycée Bouregreg|MP|2ème année|Informatique;Lycée Bouregreg;MP;2ème année;Informatique;Nouveau
+P007;Salma Bouayad;Lycée Atlas|TSI|2ème année|SI;Lycée Atlas;TSI;2ème année;SI;Rapprochement
+P008;Mohammed Saâdi;Lycée Bouregreg|MP|1ère année|traduction;Lycée Bouregreg;MP;1ère année;traduction;Ancien
+P009;Imane Mansouri;Lycée Tiznit|MP|2ème année|Physique;Lycée Tiznit;MP;2ème année;Physique;Ancien
+P010;Mohammed Bouayad;Lycée Masira|ECT|2ème année|SI;Lycée Masira;ECT;2ème année;SI;Rapprochement
+P011;Samir Choukri;Lycée Al Khawarizmi|PSI|2ème année|Chimie;Lycée Al Khawarizmi;PSI;2ème année;Chimie;Ancien
+P012;Abdellah Ait Ben;Lycée Tiznit|MP|2ème année|Anglais;Lycée Tiznit;MP;2ème année;Anglais;Rapprochement
+P013;Salma Choukri;Lycée Saadi|ECS|2ème année|Français;Lycée Saadi;ECS;2ème année;Français;Rapprochement
+P014;Salma Zoufri;Lycée Ibn Sina|TSI|2ème année|Français;Lycée Ibn Sina;TSI;2ème année;Français;Nouveau
+P015;Yassine Choukri;Lycée Ibn Sina|ECS|2ème année|Mathématiques;Lycée Ibn Sina;ECS;2ème année;Mathématiques;Rapprochement
+P016;Mohammed Benomar;Lycée Al Khawarizmi|ECT|2ème année|Physique;Lycée Al Khawarizmi;ECT;2ème année;Physique;Rapprochement
+P017;Nabil Ait Ben;Lycée El Fassi|PSI|1ère année|Mathématiques;Lycée El Fassi;PSI;1ère année;Mathématiques;Rapprochement
+P018;Abdellah Ouarzaz;Lycée Kasbah|MP|1ère année|Français;Lycée Kasbah;MP;1ère année;Français;Rapprochement
+P019;Abdellah Zoufri;Lycée Tiznit|MP|1ère année|Anglais;Lycée Tiznit;MP;1ère année;Anglais;Ancien
+P020;Rachid Essaadi;Lycée Ribat|TSI|2ème année|Chimie;Lycée Ribat;TSI;2ème année;Chimie;Ancien
+P021;Abdellah Hachim;Lycée Kasbah|PSI|1ère année|Français;Lycée Kasbah;PSI;1ère année;Français;Rapprochement
+P022;Imane Ziani;Lycée Essaouira|MP|1ère année|Anglais;Lycée Essaouira;MP;1ère année;Anglais;Rapprochement
+P023;Rachid Rifi;Lycée Masira|TSI|1ère année|Mathématiques;Lycée Masira;TSI;1ère année;Mathématiques;Ancien
+P024;Laila Ait Ben;Lycée Essaouira|PSI|1ère année|Anglais;Lycée Essaouira;PSI;1ère année;Anglais;Rapprochement
+P025;Salma Mansouri;Lycée Anfa|ECS|2ème année|Informatique;Lycée Anfa;ECS;2ème année;Informatique;Rapprochement
+P026;Samir Ziani;Lycée Tadla|MP|2ème année|Informatique;Lycée Tadla;MP;2ème année;Informatique;Rapprochement
+P027;Zineb Choukri;Lycée Masira|ECS|1ère année|SI;Lycée Masira;ECS;1ère année;SI;Ancien
+P028;Walid El Idrissi;Lycée Kasbah|PSI|1ère année|Informatique;Lycée Kasbah;PSI;1ère année;Informatique;Ancien
+P029;Salma Boulahya;Lycée Rissani|ECS|2ème année|Informatique;Lycée Rissani;ECS;2ème année;Informatique;Rapprochement
+P030;Mohammed Aziz;Lycée Tadla|ECS|2ème année|Mathématiques;Lycée Tadla;ECS;2ème année;Mathématiques;Rapprochement
+P031;Zineb Benomar;Lycée Ribat|ECS|1ère année|Français;Lycée Ribat;ECS;1ère année;Français;Rapprochement
+P032;Nabil Choukri;Lycée Sahara|ECT|1ère année|Mathématiques;Lycée Sahara;ECT;1ère année;Mathématiques;Rapprochement
+P033;Samir Saâdi;Lycée Saadi|ECT|1ère année|Français;Lycée Saadi;ECT;1ère année;Français;Rapprochement
+P034;Rachid Ziani;Lycée Ibn Sina|ECT|2ème année|SI;Lycée Ibn Sina;ECT;2ème année;SI;Ancien
+P035;Khadija Ait Ben;Lycée Essaouira|ECT|2ème année|SI;Lycée Essaouira;ECT;2ème année;SI;Rapprochement
+P036;Laila Boulahya;Lycée Essaouira|PSI|2ème année|traduction;Lycée Essaouira;PSI;2ème année;traduction;Ancien
+P037;Meryem Mansouri;Lycée El Fassi|ECS|2ème année|Français;Lycée El Fassi;ECS;2ème année;Français;Ancien
+P038;Abdellah Rifi;Lycée El Fassi|MP|1ère année|traduction;Lycée El Fassi;MP;1ère année;traduction;Ancien
+P039;Walid Benomar;Lycée Atlas|ECT|1ère année|Chimie;Lycée Atlas;ECT;1ère année;Chimie;Ancien
+P040;Imane Aziz;Lycée Rissani|ECT|1ère année|Mathématiques;Lycée Rissani;ECT;1ère année;Mathématiques;Rapprochement
+P041;Omar Belkacem;Lycée Saadi|TSI|1ère année|SI;Lycée Saadi;TSI;1ère année;SI;Rapprochement
+P042;Reda Rifi;Lycée El Fassi|PSI|1ère année|SI;Lycée El Fassi;PSI;1ère année;SI;Ancien
+P043;Imane Boulahya;Lycée Al Khawarizmi|ECS|1ère année|Mathématiques;Lycée Al Khawarizmi;ECS;1ère année;Mathématiques;Ancien
+P044;Reda Ait Ben;Lycée Ibn Sina|ECT|2ème année|traduction;Lycée Ibn Sina;ECT;2ème année;traduction;Rapprochement
+P045;Karim Rifi;Lycée Kasbah|MP|1ère année|Informatique;Lycée Kasbah;MP;1ère année;Informatique;Ancien
+P046;Zineb Aziz;Lycée Essaouira|MP|2ème année|Chimie;Lycée Essaouira;MP;2ème année;Chimie;Rapprochement
+P047;Meryem El Fassi;Lycée Kasbah|PSI|2ème année|Français;Lycée Kasbah;PSI;2ème année;Français;Rapprochement
+P048;Rachid Zoufri;Lycée Oued|TSI|1ère année|Français;Lycée Oued;TSI;1ère année;Français;Rapprochement
+P049;Karim Bouayad;Lycée Anfa|MP|2ème année|Informatique;Lycée Anfa;MP;2ème année;Informatique;Ancien
+P050;Abdellah Choukri;Lycée Ibn Sina|TSI|2ème année|SI;Lycée Ibn Sina;TSI;2ème année;SI;Rapprochement
+P051;Meryem Essaadi;Lycée Tadla|MP|1ère année|Informatique;Lycée Tadla;MP;1ère année;Informatique;Rapprochement
+P052;Reda Belkacem;Lycée Tadla|ECS|1ère année|Français;Lycée Tadla;ECS;1ère année;Français;Rapprochement
+P053;Khadija Boulahya;Lycée Sahara|TSI|2ème année|traduction;Lycée Sahara;TSI;2ème année;traduction;Rapprochement
+P054;Youssef Bennani;Lycée Kasbah|ECT|1ère année|traduction;Lycée Kasbah;ECT;1ère année;traduction;Rapprochement
+P055;Nabil Rifi;Lycée Saadi|TSI|1ère année|Anglais;Lycée Saadi;TSI;1ère année;Anglais;Nouveau
+P056;Salma Benomar;Lycée Atlas|ECS|1ère année|traduction;Lycée Atlas;ECS;1ère année;traduction;Rapprochement
+P057;Rachid Mahmoud;Lycée Masira|ECT|2ème année|Informatique;Lycée Masira;ECT;2ème année;Informatique;Rapprochement
+P058;Nabil El Fassi;Lycée Tiznit|TSI|1ère année|Mathématiques;Lycée Tiznit;TSI;1ère année;Mathématiques;Ancien
+P059;Khadija Bennani;Lycée Masira|PSI|2ème année|Chimie;Lycée Masira;PSI;2ème année;Chimie;Ancien
+P060;Omar Boulahya;Lycée Masira|PSI|1ère année|SI;Lycée Masira;PSI;1ère année;SI;Rapprochement
+P061;Nabil Ouarzaz;Lycée Masira|TSI|2ème année|Physique;Lycée Masira;TSI;2ème année;Physique;Rapprochement
+P062;Nabil Belkacem;Lycée Anfa|PSI|2ème année|Informatique;Lycée Anfa;PSI;2ème année;Informatique;Ancien
+P063;Fatima Bennani;Lycée Al Qods|ECT|1ère année|traduction;Lycée Al Qods;ECT;1ère année;traduction;Rapprochement
+P064;Walid Belkacem;Lycée Kasbah|ECT|1ère année|SI;Lycée Kasbah;ECT;1ère année;SI;Ancien
+P065;Ahmed Benomar;Lycée Rif|ECT|1ère année|traduction;Lycée Rif;ECT;1ère année;traduction;Ancien
+P066;Yassine Belkacem;Lycée Al Khawarizmi|ECT|1ère année|Français;Lycée Al Khawarizmi;ECT;1ère année;Français;Nouveau
+P067;Reda El Idrissi;Lycée Saadi|ECS|1ère année|Français;Lycée Saadi;ECS;1ère année;Français;Rapprochement
+P068;Omar Rifi;Lycée Ribat|ECT|1ère année|Mathématiques;Lycée Ribat;ECT;1ère année;Mathématiques;Rapprochement
+P069;Walid Ouarzaz;Lycée Moulay Youssef|TSI|1ère année|Anglais;Lycée Moulay Youssef;TSI;1ère année;Anglais;Ancien
+P070;Samir Essaadi;Lycée Oued|PSI|1ère année|Informatique;Lycée Oued;PSI;1ère année;Informatique;Ancien
+P071;Imane El Idrissi;Lycée Atlas|PSI|2ème année|SI;Lycée Atlas;PSI;2ème année;SI;Rapprochement
+P072;Rachid Belkacem;Lycée Essaouira|ECS|2ème année|traduction;Lycée Essaouira;ECS;2ème année;traduction;Ancien
+P073;Walid Boulahya;Lycée Tiznit|TSI|1ère année|Informatique;Lycée Tiznit;TSI;1ère année;Informatique;Ancien
+P074;Ahmed Mansouri;Lycée Ibn Sina|ECT|1ère année|Informatique;Lycée Ibn Sina;ECT;1ère année;Informatique;Ancien
+P075;Reda Bennani;Lycée Ibn Sina|ECS|1ère année|Mathématiques;Lycée Ibn Sina;ECS;1ère année;Mathématiques;Ancien
+P076;Mohammed Mahmoud;Lycée Rif|ECT|1ère année|Informatique;Lycée Rif;ECT;1ère année;Informatique;Rapprochement
+P077;Meryem Benomar;Lycée Medina|TSI|1ère année|Physique;Lycée Medina;TSI;1ère année;Physique;Rapprochement
+P078;Khadija El Amrani;Lycée El Fassi|PSI|1ère année|Chimie;Lycée El Fassi;PSI;1ère année;Chimie;Rapprochement
+P079;Samir Zoufri;Lycée Al Khawarizmi|ECS|1ère année|Physique;Lycée Al Khawarizmi;ECS;1ère année;Physique;Rapprochement
+P080;Zineb Essaadi;Lycée Atlas|PSI|1ère année|Français;Lycée Atlas;PSI;1ère année;Français;Ancien
+P081;Khadija El Fassi;Lycée Essaouira|ECT|1ère année|Français;Lycée Essaouira;ECT;1ère année;Français;Ancien
+P082;Hicham Ouarzaz;Lycée El Fassi|ECS|2ème année|Informatique;Lycée El Fassi;ECS;2ème année;Informatique;Rapprochement
+P083;Ahmed El Fassi;Lycée Medina|MP|2ème année|traduction;Lycée Medina;MP;2ème année;traduction;Ancien
+P084;Hicham Benomar;Lycée Saadi|ECS|2ème année|Chimie;Lycée Saadi;ECS;2ème année;Chimie;Ancien
+P085;Rachid Bouayad;Lycée Medina|MP|1ère année|Mathématiques;Lycée Medina;MP;1ère année;Mathématiques;Rapprochement
+P086;Khadija Saâdi;Lycée Masira|MP|2ème année|Physique;Lycée Masira;MP;2ème année;Physique;Rapprochement
+P087;Ahmed Ouarzaz;Lycée Tiznit|TSI|2ème année|Physique;Lycée Tiznit;TSI;2ème année;Physique;Rapprochement
+P088;Samir Benomar;Lycée Medina|MP|2ème année|Anglais;Lycée Medina;MP;2ème année;Anglais;Rapprochement
+P089;Yassine Mansouri;Lycée Essaouira|ECS|2ème année|SI;Lycée Essaouira;ECS;2ème année;SI;Ancien
+P090;Omar Zoufri;Lycée Masira|ECT|1ère année|Anglais;Lycée Masira;ECT;1ère année;Anglais;Rapprochement
+P091;Hicham Hachim;Lycée Rif|MP|2ème année|Mathématiques;Lycée Rif;MP;2ème année;Mathématiques;Rapprochement
+P092;Omar Ouarzaz;Lycée Essaouira|MP|1ère année|Français;Lycée Essaouira;MP;1ère année;Français;Rapprochement
+P093;Fatima Boulahya;Lycée Oued|PSI|2ème année|Mathématiques;Lycée Oued;PSI;2ème année;Mathématiques;Rapprochement
+P094;Mohammed Boulahya;Lycée Kasbah|ECS|1ère année|Physique;Lycée Kasbah;ECS;1ère année;Physique;Nouveau
+P095;Nabil Aziz;Lycée Moulay Youssef|PSI|1ère année|Français;Lycée Moulay Youssef;PSI;1ère année;Français;Ancien
+P096;Walid Mansouri;Lycée Essaouira|MP|2ème année|Physique;Lycée Essaouira;MP;2ème année;Physique;Ancien
+P097;Karim Ouarzaz;Lycée Bouregreg|PSI|1ère année|Anglais;Lycée Bouregreg;PSI;1ère année;Anglais;Rapprochement
+P098;Salma Essaadi;Lycée Kasbah|ECT|2ème année|Mathématiques;Lycée Kasbah;ECT;2ème année;Mathématiques;Ancien
+P099;Laila Mahmoud;Lycée Kasbah|ECS|1ère année|Mathématiques;Lycée Kasbah;ECS;1ère année;Mathématiques;Nouveau
+P100;Zineb Ziani;Lycée El Fassi|PSI|2ème année|Physique;Lycée El Fassi;PSI;2ème année;Physique;Rapprochement
+P101;Laila Belkacem;Lycée Kasbah|ECT|1ère année|Physique;Lycée Kasbah;ECT;1ère année;Physique;Ancien
+P102;Yassine El Amrani;Lycée Rissani|ECT|1ère année|Anglais;Lycée Rissani;ECT;1ère année;Anglais;Ancien
+P103;Laila Hachim;Lycée Ribat|ECS|2ème année|Mathématiques;Lycée Ribat;ECS;2ème année;Mathématiques;Rapprochement
+P104;Hicham Boulahya;Lycée Sahara|ECT|1ère année|Informatique;Lycée Sahara;ECT;1ère année;Informatique;Ancien
+P105;Rachid Choukri;Lycée Essaouira|ECS|1ère année|Chimie;Lycée Essaouira;ECS;1ère année;Chimie;Nouveau
+P106;Laila Choukri;Lycée Anfa|PSI|1ère année|traduction;Lycée Anfa;PSI;1ère année;traduction;Ancien
+P107;Nabil Boulahya;Lycée Al Khawarizmi|TSI|1ère année|Informatique;Lycée Al Khawarizmi;TSI;1ère année;Informatique;Rapprochement
+P108;Fatima Ouarzaz;Lycée Atlas|TSI|2ème année|traduction;Lycée Atlas;TSI;2ème année;traduction;Rapprochement
+P109;Nabil Mansouri;Lycée Ibn Sina|ECS|2ème année|Chimie;Lycée Ibn Sina;ECS;2ème année;Chimie;Nouveau
+P110;Karim Choukri;Lycée Sahara|PSI|2ème année|SI;Lycée Sahara;PSI;2ème année;SI;Nouveau
+P111;Imane Zoufri;Lycée Kasbah|ECS|2ème année|Physique;Lycée Kasbah;ECS;2ème année;Physique;Rapprochement
+P112;Zineb Zoufri;Lycée Bouregreg|TSI|1ère année|Français;Lycée Bouregreg;TSI;1ère année;Français;Ancien
+P113;Hicham Mahmoud;Lycée Essaouira|PSI|1ère année|Physique;Lycée Essaouira;PSI;1ère année;Physique;Ancien
+P114;Nabil Saâdi;Lycée Sahara|TSI|2ème année|Physique;Lycée Sahara;TSI;2ème année;Physique;Rapprochement
+P115;Walid Hachim;Lycée Tiznit|PSI|2ème année|Mathématiques;Lycée Tiznit;PSI;2ème année;Mathématiques;Rapprochement
+P116;Youssef El Idrissi;Lycée Al Qods|ECS|2ème année|Chimie;Lycée Al Qods;ECS;2ème année;Chimie;Ancien
+P117;Youssef Benomar;Lycée Anfa|ECS|2ème année|Chimie;Lycée Anfa;ECS;2ème année;Chimie;Ancien
+P118;Karim Bennani;Lycée Ribat|TSI|1ère année|SI;Lycée Ribat;TSI;1ère année;SI;Rapprochement
+P119;Samir Bouayad;Lycée Ibn Sina|TSI|1ère année|traduction;Lycée Ibn Sina;TSI;1ère année;traduction;Rapprochement
+P120;Khadija Ziani;Lycée Tadla|MP|1ère année|Chimie;Lycée Tadla;MP;1ère année;Chimie;Ancien
+P121;Walid Mahmoud;Lycée Ribat|ECS|2ème année|Physique;Lycée Ribat;ECS;2ème année;Physique;Ancien
+P122;Laila El Amrani;Lycée Medina|ECS|1ère année|Français;Lycée Medina;ECS;1ère année;Français;Rapprochement
+P123;Abdellah Mansouri;Lycée Ibn Sina|ECS|1ère année|Français;Lycée Ibn Sina;ECS;1ère année;Français;Rapprochement
+P124;Ahmed Zoufri;Lycée El Fassi|MP|1ère année|SI;Lycée El Fassi;MP;1ère année;SI;Ancien
+P125;Salma Hachim;Lycée Tadla|ECS|2ème année|Physique;Lycée Tadla;ECS;2ème année;Physique;Ancien
+P126;Khadija Ouarzaz;Lycée Essaouira|MP|2ème année|SI;Lycée Essaouira;MP;2ème année;SI;Rapprochement
+P127;Nabil Ziani;Lycée Essaouira|ECT|2ème année|Informatique;Lycée Essaouira;ECT;2ème année;Informatique;Rapprochement
+P128;Hicham Saâdi;Lycée Tiznit|MP|2ème année|Informatique;Lycée Tiznit;MP;2ème année;Informatique;Ancien
+P129;Karim Boulahya;Lycée Essaouira|TSI|2ème année|Français;Lycée Essaouira;TSI;2ème année;Français;Rapprochement
+P130;Ahmed Aziz;Lycée Saadi|ECT|2ème année|Chimie;Lycée Saadi;ECT;2ème année;Chimie;Rapprochement
+P131;Abdellah El Fassi;Lycée Kasbah|ECS|1ère année|SI;Lycée Kasbah;ECS;1ère année;SI;Ancien
+P132;Meryem Aziz;Lycée Rif|ECT|1ère année|Physique;Lycée Rif;ECT;1ère année;Physique;Nouveau
+P133;Reda Ouarzaz;Lycée Essaouira|MP|1ère année|Informatique;Lycée Essaouira;MP;1ère année;Informatique;Rapprochement
+P134;Karim Zoufri;Lycée Atlas|ECS|2ème année|Français;Lycée Atlas;ECS;2ème année;Français;Rapprochement
+P135;Laila Bennani;Lycée Atlas|ECS|2ème année|Chimie;Lycée Atlas;ECS;2ème année;Chimie;Ancien
+P136;Youssef Ait Ben;Lycée Atlas|ECT|2ème année|SI;Lycée Atlas;ECT;2ème année;SI;Ancien
+P137;Reda El Fassi;Lycée Masira|MP|2ème année|Anglais;Lycée Masira;MP;2ème année;Anglais;Rapprochement
+P138;Reda Mahmoud;Lycée Saadi|ECS|1ère année|Anglais;Lycée Saadi;ECS;1ère année;Anglais;Rapprochement
+P139;Abdellah Mahmoud;Lycée Rissani|ECS|2ème année|SI;Lycée Rissani;ECS;2ème année;SI;Ancien
+P140;Khadija Hachim;Lycée Rissani|PSI|1ère année|Mathématiques;Lycée Rissani;PSI;1ère année;Mathématiques;Rapprochement
+P141;Meryem El Amrani;Lycée Ibn Sina|MP|2ème année|traduction;Lycée Ibn Sina;MP;2ème année;traduction;Ancien
+P142;Ahmed Mahmoud;Lycée Rissani|ECT|1ère année|Chimie;Lycée Rissani;ECT;1ère année;Chimie;Nouveau
+P143;Youssef Saâdi;Lycée Al Khawarizmi|TSI|2ème année|Chimie;Lycée Al Khawarizmi;TSI;2ème année;Chimie;Nouveau
+P144;Reda Ziani;Lycée Rif|ECT|2ème année|Français;Lycée Rif;ECT;2ème année;Français;Rapprochement
+P145;Yassine El Fassi;Lycée El Fassi|MP|1ère année|Français;Lycée El Fassi;MP;1ère année;Français;Rapprochement
+P146;Hicham El Amrani;Lycée Essaouira|PSI|2ème année|Informatique;Lycée Essaouira;PSI;2ème année;Informatique;Rapprochement
+P147;Khadija Choukri;Lycée Ibn Sina|PSI|1ère année|Mathématiques;Lycée Ibn Sina;PSI;1ère année;Mathématiques;Rapprochement
+P148;Ahmed Ziani;Lycée Kasbah|ECS|2ème année|traduction;Lycée Kasbah;ECS;2ème année;traduction;Ancien
+P149;Abdellah Benomar;Lycée El Fassi|PSI|1ère année|Français;Lycée El Fassi;PSI;1ère année;Français;Ancien
+P150;Khadija Mansouri;Lycée Anfa|MP|1ère année|SI;Lycée Anfa;MP;1ère année;SI;Rapprochement

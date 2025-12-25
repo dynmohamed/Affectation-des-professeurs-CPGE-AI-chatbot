@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Affectations CPGE</title>
+    
+    <!-- Optionnel : Lien vers une icône pour l'onglet du navigateur (favicon) -->
+    <!-- <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" type="image/x-icon"> -->
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <h2>Chatbot Affectations CPGE</h2>
+        </header>
+        
+        <!-- La zone de chat est maintenant un <main> pour la sémantique et a un attribut pour l'accessibilité -->
+        <main class="chat-box" id="chat-box" aria-live="polite">
+            <div class="chat-message bot-message">
+                <p>Bonjour ! Posez-moi une question sur les affectations des professeurs.</p>
+            </div>
+        </main>
+        
+        <footer class="chat-input-area">
+            <form class="chat-input-form" id="chat-form">
+                <!-- Utilisation d'un <textarea> pour permettre les sauts de ligne et les messages longs -->
+                <textarea id="user-input" placeholder="Posez votre question ici..." rows="1" autocomplete="off"></textarea>
+                
+                <!-- Bouton d'envoi avec une icône SVG pour un look moderne -->
+                <button type="submit" aria-label="Envoyer le message">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24px" height="24px">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2 .01 7z"/>
+                    </svg>
+                </button>
+            </form>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

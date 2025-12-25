@@ -1,0 +1,650 @@
+=== RÉSULTATS DE L'AFFECTATION ===
+Total affectations: 150
+Postes non pourvus: 482
+Professeurs non affectés: 0
+Itérations de cascade: 130
+
+=== AFFECTATIONS ===
+Salma Ouarzaz -> Lycée Al Qods | TSI | 1ère année | Physique [Ancien]
+Youssef Mahmoud -> Lycée Masira | ECS | 2ème année | Chimie [Ancien]
+Fatima Choukri -> Lycée Medina | ECS | 1ère année | traduction [Ancien]
+Samir Mansouri -> Lycée El Fassi | ECS | 1ère année | Physique [Ancien]
+Walid Rifi -> Lycée Atlas | TSI | 1ère année | Chimie [Ancien]
+Rachid Mansouri -> Lycée Bouregreg | MP | 2ème année | Informatique [Nouveau]
+Salma Bouayad -> Lycée Atlas | TSI | 2ème année | SI [Rapprochement]
+Mohammed Saâdi -> Lycée Bouregreg | MP | 1ère année | traduction [Ancien]
+Imane Mansouri -> Lycée Tiznit | MP | 2ème année | Physique [Ancien]
+Mohammed Bouayad -> Lycée Masira | ECT | 2ème année | SI [Rapprochement]
+Samir Choukri -> Lycée Al Khawarizmi | PSI | 2ème année | Chimie [Ancien]
+Abdellah Ait Ben -> Lycée Tiznit | MP | 2ème année | Anglais [Rapprochement]
+Salma Choukri -> Lycée Saadi | ECS | 2ème année | Français [Rapprochement]
+Salma Zoufri -> Lycée Ibn Sina | TSI | 2ème année | Français [Nouveau]
+Yassine Choukri -> Lycée Ibn Sina | ECS | 2ème année | Mathématiques [Rapprochement]
+Mohammed Benomar -> Lycée Al Khawarizmi | ECT | 2ème année | Physique [Rapprochement]
+Nabil Ait Ben -> Lycée El Fassi | PSI | 1ère année | Mathématiques [Rapprochement]
+Abdellah Ouarzaz -> Lycée Kasbah | MP | 1ère année | Français [Rapprochement]
+Abdellah Zoufri -> Lycée Tiznit | MP | 1ère année | Anglais [Ancien]
+Rachid Essaadi -> Lycée Ribat | TSI | 2ème année | Chimie [Ancien]
+Abdellah Hachim -> Lycée Kasbah | PSI | 1ère année | Français [Rapprochement]
+Imane Ziani -> Lycée Essaouira | MP | 1ère année | Anglais [Rapprochement]
+Rachid Rifi -> Lycée Masira | TSI | 1ère année | Mathématiques [Ancien]
+Laila Ait Ben -> Lycée Essaouira | PSI | 1ère année | Anglais [Rapprochement]
+Salma Mansouri -> Lycée Anfa | ECS | 2ème année | Informatique [Rapprochement]
+Samir Ziani -> Lycée Tadla | MP | 2ème année | Informatique [Rapprochement]
+Zineb Choukri -> Lycée Masira | ECS | 1ère année | SI [Ancien]
+Walid El Idrissi -> Lycée Kasbah | PSI | 1ère année | Informatique [Ancien]
+Salma Boulahya -> Lycée Rissani | ECS | 2ème année | Informatique [Rapprochement]
+Mohammed Aziz -> Lycée Tadla | ECS | 2ème année | Mathématiques [Rapprochement]
+Zineb Benomar -> Lycée Ribat | ECS | 1ère année | Français [Rapprochement]
+Nabil Choukri -> Lycée Sahara | ECT | 1ère année | Mathématiques [Rapprochement]
+Samir Saâdi -> Lycée Saadi | ECT | 1ère année | Français [Rapprochement]
+Rachid Ziani -> Lycée Ibn Sina | ECT | 2ème année | SI [Ancien]
+Khadija Ait Ben -> Lycée Essaouira | ECT | 2ème année | SI [Rapprochement]
+Laila Boulahya -> Lycée Essaouira | PSI | 2ème année | traduction [Ancien]
+Meryem Mansouri -> Lycée El Fassi | ECS | 2ème année | Français [Ancien]
+Abdellah Rifi -> Lycée El Fassi | MP | 1ère année | traduction [Ancien]
+Walid Benomar -> Lycée Atlas | ECT | 1ère année | Chimie [Ancien]
+Imane Aziz -> Lycée Rissani | ECT | 1ère année | Mathématiques [Rapprochement]
+Omar Belkacem -> Lycée Saadi | TSI | 1ère année | SI [Rapprochement]
+Reda Rifi -> Lycée El Fassi | PSI | 1ère année | SI [Ancien]
+Imane Boulahya -> Lycée Al Khawarizmi | ECS | 1ère année | Mathématiques [Ancien]
+Reda Ait Ben -> Lycée Ibn Sina | ECT | 2ème année | traduction [Rapprochement]
+Karim Rifi -> Lycée Kasbah | MP | 1ère année | Informatique [Ancien]
+Zineb Aziz -> Lycée Essaouira | MP | 2ème année | Chimie [Rapprochement]
+Meryem El Fassi -> Lycée Kasbah | PSI | 2ème année | Français [Rapprochement]
+Rachid Zoufri -> Lycée Oued | TSI | 1ère année | Français [Rapprochement]
+Karim Bouayad -> Lycée Anfa | MP | 2ème année | Informatique [Ancien]
+Abdellah Choukri -> Lycée Ibn Sina | TSI | 2ème année | SI [Rapprochement]
+Meryem Essaadi -> Lycée Tadla | MP | 1ère année | Informatique [Rapprochement]
+Reda Belkacem -> Lycée Tadla | ECS | 1ère année | Français [Rapprochement]
+Khadija Boulahya -> Lycée Sahara | TSI | 2ème année | traduction [Rapprochement]
+Youssef Bennani -> Lycée Kasbah | ECT | 1ère année | traduction [Rapprochement]
+Nabil Rifi -> Lycée Saadi | TSI | 1ère année | Anglais [Nouveau]
+Salma Benomar -> Lycée Atlas | ECS | 1ère année | traduction [Rapprochement]
+Rachid Mahmoud -> Lycée Masira | ECT | 2ème année | Informatique [Rapprochement]
+Nabil El Fassi -> Lycée Tiznit | TSI | 1ère année | Mathématiques [Ancien]
+Khadija Bennani -> Lycée Masira | PSI | 2ème année | Chimie [Ancien]
+Omar Boulahya -> Lycée Masira | PSI | 1ère année | SI [Rapprochement]
+Nabil Ouarzaz -> Lycée Masira | TSI | 2ème année | Physique [Rapprochement]
+Nabil Belkacem -> Lycée Anfa | PSI | 2ème année | Informatique [Ancien]
+Fatima Bennani -> Lycée Al Qods | ECT | 1ère année | traduction [Rapprochement]
+Walid Belkacem -> Lycée Kasbah | ECT | 1ère année | SI [Ancien]
+Ahmed Benomar -> Lycée Rif | ECT | 1ère année | traduction [Ancien]
+Yassine Belkacem -> Lycée Al Khawarizmi | ECT | 1ère année | Français [Nouveau]
+Reda El Idrissi -> Lycée Saadi | ECS | 1ère année | Français [Rapprochement]
+Omar Rifi -> Lycée Ribat | ECT | 1ère année | Mathématiques [Rapprochement]
+Walid Ouarzaz -> Lycée Moulay Youssef | TSI | 1ère année | Anglais [Ancien]
+Samir Essaadi -> Lycée Oued | PSI | 1ère année | Informatique [Ancien]
+Imane El Idrissi -> Lycée Atlas | PSI | 2ème année | SI [Rapprochement]
+Rachid Belkacem -> Lycée Essaouira | ECS | 2ème année | traduction [Ancien]
+Walid Boulahya -> Lycée Tiznit | TSI | 1ère année | Informatique [Ancien]
+Ahmed Mansouri -> Lycée Ibn Sina | ECT | 1ère année | Informatique [Ancien]
+Reda Bennani -> Lycée Ibn Sina | ECS | 1ère année | Mathématiques [Ancien]
+Mohammed Mahmoud -> Lycée Rif | ECT | 1ère année | Informatique [Rapprochement]
+Meryem Benomar -> Lycée Medina | TSI | 1ère année | Physique [Rapprochement]
+Khadija El Amrani -> Lycée El Fassi | PSI | 1ère année | Chimie [Rapprochement]
+Samir Zoufri -> Lycée Al Khawarizmi | ECS | 1ère année | Physique [Rapprochement]
+Zineb Essaadi -> Lycée Atlas | PSI | 1ère année | Français [Ancien]
+Khadija El Fassi -> Lycée Essaouira | ECT | 1ère année | Français [Ancien]
+Hicham Ouarzaz -> Lycée El Fassi | ECS | 2ème année | Informatique [Rapprochement]
+Ahmed El Fassi -> Lycée Medina | MP | 2ème année | traduction [Ancien]
+Hicham Benomar -> Lycée Saadi | ECS | 2ème année | Chimie [Ancien]
+Rachid Bouayad -> Lycée Medina | MP | 1ère année | Mathématiques [Rapprochement]
+Khadija Saâdi -> Lycée Masira | MP | 2ème année | Physique [Rapprochement]
+Ahmed Ouarzaz -> Lycée Tiznit | TSI | 2ème année | Physique [Rapprochement]
+Samir Benomar -> Lycée Medina | MP | 2ème année | Anglais [Rapprochement]
+Yassine Mansouri -> Lycée Essaouira | ECS | 2ème année | SI [Ancien]
+Omar Zoufri -> Lycée Masira | ECT | 1ère année | Anglais [Rapprochement]
+Hicham Hachim -> Lycée Rif | MP | 2ème année | Mathématiques [Rapprochement]
+Omar Ouarzaz -> Lycée Essaouira | MP | 1ère année | Français [Rapprochement]
+Fatima Boulahya -> Lycée Oued | PSI | 2ème année | Mathématiques [Rapprochement]
+Mohammed Boulahya -> Lycée Kasbah | ECS | 1ère année | Physique [Nouveau]
+Nabil Aziz -> Lycée Moulay Youssef | PSI | 1ère année | Français [Ancien]
+Walid Mansouri -> Lycée Essaouira | MP | 2ème année | Physique [Ancien]
+Karim Ouarzaz -> Lycée Bouregreg | PSI | 1ère année | Anglais [Rapprochement]
+Salma Essaadi -> Lycée Kasbah | ECT | 2ème année | Mathématiques [Ancien]
+Laila Mahmoud -> Lycée Kasbah | ECS | 1ère année | Mathématiques [Nouveau]
+Zineb Ziani -> Lycée El Fassi | PSI | 2ème année | Physique [Rapprochement]
+Laila Belkacem -> Lycée Kasbah | ECT | 1ère année | Physique [Ancien]
+Yassine El Amrani -> Lycée Rissani | ECT | 1ère année | Anglais [Ancien]
+Laila Hachim -> Lycée Ribat | ECS | 2ème année | Mathématiques [Rapprochement]
+Hicham Boulahya -> Lycée Sahara | ECT | 1ère année | Informatique [Ancien]
+Rachid Choukri -> Lycée Essaouira | ECS | 1ère année | Chimie [Nouveau]
+Laila Choukri -> Lycée Anfa | PSI | 1ère année | traduction [Ancien]
+Nabil Boulahya -> Lycée Al Khawarizmi | TSI | 1ère année | Informatique [Rapprochement]
+Fatima Ouarzaz -> Lycée Atlas | TSI | 2ème année | traduction [Rapprochement]
+Nabil Mansouri -> Lycée Ibn Sina | ECS | 2ème année | Chimie [Nouveau]
+Karim Choukri -> Lycée Sahara | PSI | 2ème année | SI [Nouveau]
+Imane Zoufri -> Lycée Kasbah | ECS | 2ème année | Physique [Rapprochement]
+Zineb Zoufri -> Lycée Bouregreg | TSI | 1ère année | Français [Ancien]
+Hicham Mahmoud -> Lycée Essaouira | PSI | 1ère année | Physique [Ancien]
+Nabil Saâdi -> Lycée Sahara | TSI | 2ème année | Physique [Rapprochement]
+Walid Hachim -> Lycée Tiznit | PSI | 2ème année | Mathématiques [Rapprochement]
+Youssef El Idrissi -> Lycée Al Qods | ECS | 2ème année | Chimie [Ancien]
+Youssef Benomar -> Lycée Anfa | ECS | 2ème année | Chimie [Ancien]
+Karim Bennani -> Lycée Ribat | TSI | 1ère année | SI [Rapprochement]
+Samir Bouayad -> Lycée Ibn Sina | TSI | 1ère année | traduction [Rapprochement]
+Khadija Ziani -> Lycée Tadla | MP | 1ère année | Chimie [Ancien]
+Walid Mahmoud -> Lycée Ribat | ECS | 2ème année | Physique [Ancien]
+Laila El Amrani -> Lycée Medina | ECS | 1ère année | Français [Rapprochement]
+Abdellah Mansouri -> Lycée Ibn Sina | ECS | 1ère année | Français [Rapprochement]
+Ahmed Zoufri -> Lycée El Fassi | MP | 1ère année | SI [Ancien]
+Salma Hachim -> Lycée Tadla | ECS | 2ème année | Physique [Ancien]
+Khadija Ouarzaz -> Lycée Essaouira | MP | 2ème année | SI [Rapprochement]
+Nabil Ziani -> Lycée Essaouira | ECT | 2ème année | Informatique [Rapprochement]
+Hicham Saâdi -> Lycée Tiznit | MP | 2ème année | Informatique [Ancien]
+Karim Boulahya -> Lycée Essaouira | TSI | 2ème année | Français [Rapprochement]
+Ahmed Aziz -> Lycée Saadi | ECT | 2ème année | Chimie [Rapprochement]
+Abdellah El Fassi -> Lycée Kasbah | ECS | 1ère année | SI [Ancien]
+Meryem Aziz -> Lycée Rif | ECT | 1ère année | Physique [Nouveau]
+Reda Ouarzaz -> Lycée Essaouira | MP | 1ère année | Informatique [Rapprochement]
+Karim Zoufri -> Lycée Atlas | ECS | 2ème année | Français [Rapprochement]
+Laila Bennani -> Lycée Atlas | ECS | 2ème année | Chimie [Ancien]
+Youssef Ait Ben -> Lycée Atlas | ECT | 2ème année | SI [Ancien]
+Reda El Fassi -> Lycée Masira | MP | 2ème année | Anglais [Rapprochement]
+Reda Mahmoud -> Lycée Saadi | ECS | 1ère année | Anglais [Rapprochement]
+Abdellah Mahmoud -> Lycée Rissani | ECS | 2ème année | SI [Ancien]
+Khadija Hachim -> Lycée Rissani | PSI | 1ère année | Mathématiques [Rapprochement]
+Meryem El Amrani -> Lycée Ibn Sina | MP | 2ème année | traduction [Ancien]
+Ahmed Mahmoud -> Lycée Rissani | ECT | 1ère année | Chimie [Nouveau]
+Youssef Saâdi -> Lycée Al Khawarizmi | TSI | 2ème année | Chimie [Nouveau]
+Reda Ziani -> Lycée Rif | ECT | 2ème année | Français [Rapprochement]
+Yassine El Fassi -> Lycée El Fassi | MP | 1ère année | Français [Rapprochement]
+Hicham El Amrani -> Lycée Essaouira | PSI | 2ème année | Informatique [Rapprochement]
+Khadija Choukri -> Lycée Ibn Sina | PSI | 1ère année | Mathématiques [Rapprochement]
+Ahmed Ziani -> Lycée Kasbah | ECS | 2ème année | traduction [Ancien]
+Abdellah Benomar -> Lycée El Fassi | PSI | 1ère année | Français [Ancien]
+Khadija Mansouri -> Lycée Anfa | MP | 1ère année | SI [Rapprochement]
+
+=== POSTES NON POURVUS ===
+Lycée Essaouira: Français (PSI 1ère année)
+Lycée Essaouira: SI (PSI 1ère année)
+Lycée Essaouira: Français (PSI 2ème année)
+Lycée Essaouira: Anglais (PSI 2ème année)
+Lycée Essaouira: Mathématiques (MP 1ère année)
+Lycée Essaouira: traduction (MP 1ère année)
+Lycée Essaouira: traduction (MP 2ème année)
+Lycée Essaouira: Chimie (ECT 1ère année)
+Lycée Essaouira: SI (ECT 1ère année)
+Lycée Essaouira: Physique (ECT 2ème année)
+Lycée Essaouira: Chimie (ECT 2ème année)
+Lycée Essaouira: Français (ECT 2ème année)
+Lycée Essaouira: Physique (TSI 1ère année)
+Lycée Essaouira: Anglais (TSI 1ère année)
+Lycée Essaouira: traduction (TSI 1ère année)
+Lycée Essaouira: Anglais (TSI 2ème année)
+Lycée Essaouira: SI (TSI 2ème année)
+Lycée Essaouira: Français (ECS 1ère année)
+Lycée Essaouira: Anglais (ECS 1ère année)
+Lycée Essaouira: Mathématiques (ECS 2ème année)
+Lycée El Fassi: Mathématiques (ECS 1ère année)
+Lycée El Fassi: SI (ECS 1ère année)
+Lycée El Fassi: SI (ECS 2ème année)
+Lycée El Fassi: Chimie (PSI 2ème année)
+Lycée El Fassi: Anglais (PSI 2ème année)
+Lycée El Fassi: Informatique (PSI 2ème année)
+Lycée El Fassi: Mathématiques (MP 1ère année)
+Lycée El Fassi: Anglais (MP 1ère année)
+Lycée El Fassi: Chimie (MP 2ème année)
+Lycée El Fassi: Français (MP 2ème année)
+Lycée El Fassi: traduction (MP 2ème année)
+Lycée El Fassi: SI (MP 2ème année)
+Lycée Kasbah: Chimie (ECT 1ère année)
+Lycée Kasbah: Français (ECT 1ère année)
+Lycée Kasbah: Physique (ECT 2ème année)
+Lycée Kasbah: Chimie (ECT 2ème année)
+Lycée Kasbah: Français (ECT 2ème année)
+Lycée Kasbah: traduction (ECT 2ème année)
+Lycée Kasbah: Physique (PSI 1ère année)
+Lycée Kasbah: Anglais (PSI 1ère année)
+Lycée Kasbah: SI (PSI 1ère année)
+Lycée Kasbah: Physique (PSI 2ème année)
+Lycée Kasbah: Chimie (PSI 2ème année)
+Lycée Kasbah: Anglais (PSI 2ème année)
+Lycée Kasbah: Informatique (PSI 2ème année)
+Lycée Kasbah: Informatique (ECS 1ère année)
+Lycée Kasbah: Mathématiques (ECS 2ème année)
+Lycée Kasbah: Anglais (ECS 2ème année)
+Lycée Kasbah: SI (ECS 2ème année)
+Lycée Kasbah: Mathématiques (TSI 1ère année)
+Lycée Kasbah: Physique (TSI 1ère année)
+Lycée Kasbah: Français (TSI 1ère année)
+Lycée Kasbah: Anglais (TSI 1ère année)
+Lycée Kasbah: Physique (TSI 2ème année)
+Lycée Kasbah: Français (TSI 2ème année)
+Lycée Kasbah: Anglais (TSI 2ème année)
+Lycée Kasbah: Informatique (TSI 2ème année)
+Lycée Kasbah: Physique (MP 1ère année)
+Lycée Kasbah: SI (MP 1ère année)
+Lycée Kasbah: Chimie (MP 2ème année)
+Lycée Kasbah: Anglais (MP 2ème année)
+Lycée Kasbah: SI (MP 2ème année)
+Lycée Atlas: Mathématiques (ECS 1ère année)
+Lycée Atlas: Informatique (ECS 1ère année)
+Lycée Atlas: Anglais (ECS 2ème année)
+Lycée Atlas: Informatique (ECS 2ème année)
+Lycée Atlas: SI (ECS 2ème année)
+Lycée Atlas: Mathématiques (MP 1ère année)
+Lycée Atlas: Physique (MP 1ère année)
+Lycée Atlas: Français (MP 1ère année)
+Lycée Atlas: Anglais (MP 1ère année)
+Lycée Atlas: Physique (MP 2ème année)
+Lycée Atlas: Chimie (MP 2ème année)
+Lycée Atlas: Français (MP 2ème année)
+Lycée Atlas: Physique (PSI 1ère année)
+Lycée Atlas: Informatique (PSI 1ère année)
+Lycée Atlas: Mathématiques (PSI 2ème année)
+Lycée Atlas: Chimie (PSI 2ème année)
+Lycée Atlas: Informatique (PSI 2ème année)
+Lycée Atlas: traduction (PSI 2ème année)
+Lycée Atlas: Informatique (TSI 1ère année)
+Lycée Atlas: traduction (TSI 1ère année)
+Lycée Atlas: Mathématiques (TSI 2ème année)
+Lycée Atlas: Physique (TSI 2ème année)
+Lycée Atlas: Informatique (TSI 2ème année)
+Lycée Atlas: Français (ECT 1ère année)
+Lycée Atlas: traduction (ECT 1ère année)
+Lycée Atlas: Mathématiques (ECT 2ème année)
+Lycée Atlas: Physique (ECT 2ème année)
+Lycée Atlas: Chimie (ECT 2ème année)
+Lycée Rissani: Mathématiques (ECS 1ère année)
+Lycée Rissani: Physique (ECS 1ère année)
+Lycée Rissani: Français (ECS 1ère année)
+Lycée Rissani: Anglais (ECS 1ère année)
+Lycée Rissani: Mathématiques (ECS 2ème année)
+Lycée Rissani: Anglais (ECS 2ème année)
+Lycée Rissani: traduction (ECS 2ème année)
+Lycée Rissani: Français (ECT 1ère année)
+Lycée Rissani: Informatique (ECT 1ère année)
+Lycée Rissani: Chimie (ECT 2ème année)
+Lycée Rissani: Anglais (ECT 2ème année)
+Lycée Rissani: Informatique (ECT 2ème année)
+Lycée Rissani: Chimie (PSI 1ère année)
+Lycée Rissani: Français (PSI 1ère année)
+Lycée Rissani: traduction (PSI 1ère année)
+Lycée Rissani: Chimie (PSI 2ème année)
+Lycée Rissani: Français (PSI 2ème année)
+Lycée Rissani: Anglais (PSI 2ème année)
+Lycée Rissani: Informatique (PSI 2ème année)
+Lycée Al Qods: Français (ECS 1ère année)
+Lycée Al Qods: Anglais (ECS 1ère année)
+Lycée Al Qods: traduction (ECS 1ère année)
+Lycée Al Qods: Mathématiques (ECS 2ème année)
+Lycée Al Qods: Français (ECS 2ème année)
+Lycée Al Qods: Anglais (ECS 2ème année)
+Lycée Al Qods: Informatique (ECS 2ème année)
+Lycée Al Qods: traduction (TSI 1ère année)
+Lycée Al Qods: SI (TSI 1ère année)
+Lycée Al Qods: Physique (TSI 2ème année)
+Lycée Al Qods: Français (TSI 2ème année)
+Lycée Al Qods: Anglais (TSI 2ème année)
+Lycée Al Qods: Informatique (TSI 2ème année)
+Lycée Al Qods: Mathématiques (ECT 1ère année)
+Lycée Al Qods: Français (ECT 1ère année)
+Lycée Al Qods: Anglais (ECT 1ère année)
+Lycée Al Qods: Mathématiques (ECT 2ème année)
+Lycée Al Qods: Physique (ECT 2ème année)
+Lycée Al Qods: traduction (ECT 2ème année)
+Lycée Ribat: Physique (TSI 1ère année)
+Lycée Ribat: Français (TSI 1ère année)
+Lycée Ribat: Anglais (TSI 1ère année)
+Lycée Ribat: Informatique (TSI 1ère année)
+Lycée Ribat: Physique (TSI 2ème année)
+Lycée Ribat: SI (TSI 2ème année)
+Lycée Ribat: Chimie (ECS 1ère année)
+Lycée Ribat: Informatique (ECS 1ère année)
+Lycée Ribat: SI (ECS 1ère année)
+Lycée Ribat: Français (ECS 2ème année)
+Lycée Ribat: traduction (ECS 2ème année)
+Lycée Ribat: Chimie (ECT 1ère année)
+Lycée Ribat: traduction (ECT 1ère année)
+Lycée Ribat: Physique (ECT 2ème année)
+Lycée Ribat: Chimie (ECT 2ème année)
+Lycée Ribat: Français (ECT 2ème année)
+Lycée Ribat: Anglais (ECT 2ème année)
+Lycée Ribat: traduction (ECT 2ème année)
+Lycée Ibn Sina: Mathématiques (MP 1ère année)
+Lycée Ibn Sina: Chimie (MP 1ère année)
+Lycée Ibn Sina: traduction (MP 1ère année)
+Lycée Ibn Sina: Mathématiques (MP 2ème année)
+Lycée Ibn Sina: Chimie (MP 2ème année)
+Lycée Ibn Sina: Anglais (MP 2ème année)
+Lycée Ibn Sina: Chimie (TSI 1ère année)
+Lycée Ibn Sina: Informatique (TSI 1ère année)
+Lycée Ibn Sina: Chimie (TSI 2ème année)
+Lycée Ibn Sina: Informatique (TSI 2ème année)
+Lycée Ibn Sina: traduction (TSI 2ème année)
+Lycée Ibn Sina: Mathématiques (ECT 1ère année)
+Lycée Ibn Sina: Physique (ECT 1ère année)
+Lycée Ibn Sina: Français (ECT 2ème année)
+Lycée Ibn Sina: Anglais (ECT 2ème année)
+Lycée Ibn Sina: Physique (ECS 1ère année)
+Lycée Ibn Sina: Anglais (ECS 1ère année)
+Lycée Ibn Sina: Informatique (ECS 1ère année)
+Lycée Ibn Sina: traduction (ECS 2ème année)
+Lycée Ibn Sina: Chimie (PSI 1ère année)
+Lycée Ibn Sina: Informatique (PSI 1ère année)
+Lycée Ibn Sina: Physique (PSI 2ème année)
+Lycée Ibn Sina: Chimie (PSI 2ème année)
+Lycée Ibn Sina: Français (PSI 2ème année)
+Lycée Al Khawarizmi: Physique (MP 1ère année)
+Lycée Al Khawarizmi: Français (MP 1ère année)
+Lycée Al Khawarizmi: Anglais (MP 1ère année)
+Lycée Al Khawarizmi: Informatique (MP 1ère année)
+Lycée Al Khawarizmi: Mathématiques (MP 2ème année)
+Lycée Al Khawarizmi: Physique (MP 2ème année)
+Lycée Al Khawarizmi: Chimie (MP 2ème année)
+Lycée Al Khawarizmi: Français (MP 2ème année)
+Lycée Al Khawarizmi: traduction (MP 2ème année)
+Lycée Al Khawarizmi: Mathématiques (PSI 1ère année)
+Lycée Al Khawarizmi: Physique (PSI 1ère année)
+Lycée Al Khawarizmi: Informatique (PSI 1ère année)
+Lycée Al Khawarizmi: traduction (PSI 1ère année)
+Lycée Al Khawarizmi: SI (PSI 1ère année)
+Lycée Al Khawarizmi: Physique (PSI 2ème année)
+Lycée Al Khawarizmi: Anglais (PSI 2ème année)
+Lycée Al Khawarizmi: Informatique (PSI 2ème année)
+Lycée Al Khawarizmi: SI (PSI 2ème année)
+Lycée Al Khawarizmi: Physique (ECT 1ère année)
+Lycée Al Khawarizmi: Anglais (ECT 1ère année)
+Lycée Al Khawarizmi: SI (ECT 1ère année)
+Lycée Al Khawarizmi: Chimie (ECT 2ème année)
+Lycée Al Khawarizmi: Français (ECT 2ème année)
+Lycée Al Khawarizmi: Informatique (ECS 1ère année)
+Lycée Al Khawarizmi: SI (ECS 1ère année)
+Lycée Al Khawarizmi: Chimie (ECS 2ème année)
+Lycée Al Khawarizmi: Anglais (ECS 2ème année)
+Lycée Al Khawarizmi: Informatique (ECS 2ème année)
+Lycée Al Khawarizmi: SI (ECS 2ème année)
+Lycée Al Khawarizmi: Mathématiques (TSI 1ère année)
+Lycée Al Khawarizmi: Physique (TSI 1ère année)
+Lycée Al Khawarizmi: Mathématiques (TSI 2ème année)
+Lycée Al Khawarizmi: Informatique (TSI 2ème année)
+Lycée Al Khawarizmi: traduction (TSI 2ème année)
+Lycée Al Khawarizmi: SI (TSI 2ème année)
+Lycée Saadi: Anglais (ECT 1ère année)
+Lycée Saadi: Informatique (ECT 1ère année)
+Lycée Saadi: Français (ECT 2ème année)
+Lycée Saadi: Anglais (ECT 2ème année)
+Lycée Saadi: traduction (ECT 2ème année)
+Lycée Saadi: SI (ECT 2ème année)
+Lycée Saadi: Physique (TSI 1ère année)
+Lycée Saadi: Français (TSI 1ère année)
+Lycée Saadi: Physique (TSI 2ème année)
+Lycée Saadi: Français (TSI 2ème année)
+Lycée Saadi: Anglais (TSI 2ème année)
+Lycée Saadi: traduction (TSI 2ème année)
+Lycée Saadi: SI (TSI 2ème année)
+Lycée Saadi: Mathématiques (MP 1ère année)
+Lycée Saadi: Français (MP 1ère année)
+Lycée Saadi: traduction (MP 1ère année)
+Lycée Saadi: SI (MP 1ère année)
+Lycée Saadi: Mathématiques (MP 2ème année)
+Lycée Saadi: Physique (MP 2ème année)
+Lycée Saadi: Chimie (MP 2ème année)
+Lycée Saadi: Mathématiques (ECS 1ère année)
+Lycée Saadi: Informatique (ECS 1ère année)
+Lycée Saadi: traduction (ECS 2ème année)
+Lycée Oued: Mathématiques (ECT 1ère année)
+Lycée Oued: traduction (ECT 1ère année)
+Lycée Oued: SI (ECT 1ère année)
+Lycée Oued: Mathématiques (ECT 2ème année)
+Lycée Oued: Physique (ECT 2ème année)
+Lycée Oued: Chimie (ECT 2ème année)
+Lycée Oued: Français (ECT 2ème année)
+Lycée Oued: SI (ECT 2ème année)
+Lycée Oued: Anglais (TSI 1ère année)
+Lycée Oued: Informatique (TSI 1ère année)
+Lycée Oued: traduction (TSI 1ère année)
+Lycée Oued: SI (TSI 1ère année)
+Lycée Oued: Mathématiques (TSI 2ème année)
+Lycée Oued: Anglais (TSI 2ème année)
+Lycée Oued: Informatique (TSI 2ème année)
+Lycée Oued: SI (TSI 2ème année)
+Lycée Oued: Physique (PSI 1ère année)
+Lycée Oued: Français (PSI 1ère année)
+Lycée Oued: traduction (PSI 1ère année)
+Lycée Oued: SI (PSI 1ère année)
+Lycée Oued: Chimie (PSI 2ème année)
+Lycée Oued: Français (PSI 2ème année)
+Lycée Oued: Informatique (PSI 2ème année)
+Lycée Oued: SI (PSI 2ème année)
+Lycée Tadla: Informatique (ECS 1ère année)
+Lycée Tadla: traduction (ECS 1ère année)
+Lycée Tadla: Français (ECS 2ème année)
+Lycée Tadla: Mathématiques (ECT 1ère année)
+Lycée Tadla: Physique (ECT 1ère année)
+Lycée Tadla: Français (ECT 1ère année)
+Lycée Tadla: Anglais (ECT 1ère année)
+Lycée Tadla: traduction (ECT 1ère année)
+Lycée Tadla: Physique (ECT 2ème année)
+Lycée Tadla: Chimie (ECT 2ème année)
+Lycée Tadla: Français (ECT 2ème année)
+Lycée Tadla: Chimie (TSI 1ère année)
+Lycée Tadla: Informatique (TSI 1ère année)
+Lycée Tadla: traduction (TSI 1ère année)
+Lycée Tadla: Chimie (TSI 2ème année)
+Lycée Tadla: Français (TSI 2ème année)
+Lycée Tadla: Anglais (TSI 2ème année)
+Lycée Tadla: Informatique (TSI 2ème année)
+Lycée Tadla: Physique (MP 1ère année)
+Lycée Tadla: traduction (MP 1ère année)
+Lycée Tadla: Chimie (MP 2ème année)
+Lycée Tadla: SI (MP 2ème année)
+Lycée Sahara: Français (ECT 1ère année)
+Lycée Sahara: traduction (ECT 1ère année)
+Lycée Sahara: Français (ECT 2ème année)
+Lycée Sahara: Anglais (ECT 2ème année)
+Lycée Sahara: SI (ECT 2ème année)
+Lycée Sahara: Physique (TSI 1ère année)
+Lycée Sahara: Anglais (TSI 1ère année)
+Lycée Sahara: Informatique (TSI 1ère année)
+Lycée Sahara: SI (TSI 1ère année)
+Lycée Sahara: Mathématiques (TSI 2ème année)
+Lycée Sahara: Français (TSI 2ème année)
+Lycée Sahara: SI (TSI 2ème année)
+Lycée Sahara: Mathématiques (PSI 1ère année)
+Lycée Sahara: Physique (PSI 1ère année)
+Lycée Sahara: Français (PSI 1ère année)
+Lycée Sahara: Physique (PSI 2ème année)
+Lycée Sahara: Chimie (PSI 2ème année)
+Lycée Rif: Physique (TSI 1ère année)
+Lycée Rif: Chimie (TSI 1ère année)
+Lycée Rif: Informatique (TSI 1ère année)
+Lycée Rif: Informatique (TSI 2ème année)
+Lycée Rif: traduction (TSI 2ème année)
+Lycée Rif: SI (TSI 2ème année)
+Lycée Rif: Mathématiques (ECT 1ère année)
+Lycée Rif: Anglais (ECT 1ère année)
+Lycée Rif: Mathématiques (ECT 2ème année)
+Lycée Rif: Anglais (ECT 2ème année)
+Lycée Rif: Informatique (ECT 2ème année)
+Lycée Rif: SI (ECT 2ème année)
+Lycée Rif: Mathématiques (PSI 1ère année)
+Lycée Rif: Français (PSI 1ère année)
+Lycée Rif: Anglais (PSI 1ère année)
+Lycée Rif: Informatique (PSI 1ère année)
+Lycée Rif: Mathématiques (PSI 2ème année)
+Lycée Rif: Physique (PSI 2ème année)
+Lycée Rif: Chimie (PSI 2ème année)
+Lycée Rif: Français (PSI 2ème année)
+Lycée Rif: Informatique (PSI 2ème année)
+Lycée Rif: Physique (MP 1ère année)
+Lycée Rif: Chimie (MP 1ère année)
+Lycée Rif: Anglais (MP 1ère année)
+Lycée Rif: SI (MP 1ère année)
+Lycée Rif: Physique (MP 2ème année)
+Lycée Rif: Chimie (MP 2ème année)
+Lycée Rif: Français (MP 2ème année)
+Lycée Rif: SI (MP 2ème année)
+Lycée Rif: Mathématiques (ECS 1ère année)
+Lycée Rif: Anglais (ECS 1ère année)
+Lycée Rif: SI (ECS 1ère année)
+Lycée Rif: Mathématiques (ECS 2ème année)
+Lycée Rif: Chimie (ECS 2ème année)
+Lycée Rif: Français (ECS 2ème année)
+Lycée Rif: traduction (ECS 2ème année)
+Lycée Moulay Youssef: Physique (MP 1ère année)
+Lycée Moulay Youssef: Anglais (MP 1ère année)
+Lycée Moulay Youssef: SI (MP 1ère année)
+Lycée Moulay Youssef: Mathématiques (MP 2ème année)
+Lycée Moulay Youssef: Physique (MP 2ème année)
+Lycée Moulay Youssef: Français (MP 2ème année)
+Lycée Moulay Youssef: Anglais (MP 2ème année)
+Lycée Moulay Youssef: Chimie (TSI 1ère année)
+Lycée Moulay Youssef: traduction (TSI 1ère année)
+Lycée Moulay Youssef: Mathématiques (TSI 2ème année)
+Lycée Moulay Youssef: Chimie (TSI 2ème année)
+Lycée Moulay Youssef: Informatique (TSI 2ème année)
+Lycée Moulay Youssef: SI (TSI 2ème année)
+Lycée Moulay Youssef: Mathématiques (PSI 1ère année)
+Lycée Moulay Youssef: Physique (PSI 1ère année)
+Lycée Moulay Youssef: Chimie (PSI 1ère année)
+Lycée Moulay Youssef: Mathématiques (PSI 2ème année)
+Lycée Moulay Youssef: Physique (PSI 2ème année)
+Lycée Moulay Youssef: Chimie (PSI 2ème année)
+Lycée Moulay Youssef: Anglais (PSI 2ème année)
+Lycée Moulay Youssef: Informatique (PSI 2ème année)
+Lycée Moulay Youssef: Mathématiques (ECT 1ère année)
+Lycée Moulay Youssef: Physique (ECT 1ère année)
+Lycée Moulay Youssef: Chimie (ECT 1ère année)
+Lycée Moulay Youssef: Informatique (ECT 1ère année)
+Lycée Moulay Youssef: SI (ECT 1ère année)
+Lycée Moulay Youssef: Mathématiques (ECT 2ème année)
+Lycée Moulay Youssef: Chimie (ECT 2ème année)
+Lycée Moulay Youssef: Anglais (ECT 2ème année)
+Lycée Moulay Youssef: SI (ECT 2ème année)
+Lycée Moulay Youssef: Mathématiques (ECS 1ère année)
+Lycée Moulay Youssef: Chimie (ECS 1ère année)
+Lycée Moulay Youssef: Français (ECS 1ère année)
+Lycée Moulay Youssef: SI (ECS 1ère année)
+Lycée Moulay Youssef: Mathématiques (ECS 2ème année)
+Lycée Moulay Youssef: Français (ECS 2ème année)
+Lycée Moulay Youssef: Anglais (ECS 2ème année)
+Lycée Anfa: Mathématiques (MP 1ère année)
+Lycée Anfa: Physique (MP 1ère année)
+Lycée Anfa: Informatique (MP 1ère année)
+Lycée Anfa: Physique (MP 2ème année)
+Lycée Anfa: Français (MP 2ème année)
+Lycée Anfa: traduction (MP 2ème année)
+Lycée Anfa: Chimie (ECS 1ère année)
+Lycée Anfa: Français (ECS 1ère année)
+Lycée Anfa: SI (ECS 1ère année)
+Lycée Anfa: Mathématiques (ECS 2ème année)
+Lycée Anfa: SI (ECS 2ème année)
+Lycée Anfa: Anglais (PSI 1ère année)
+Lycée Anfa: SI (PSI 1ère année)
+Lycée Anfa: Mathématiques (PSI 2ème année)
+Lycée Anfa: Chimie (PSI 2ème année)
+Lycée Anfa: Anglais (PSI 2ème année)
+Lycée Anfa: SI (PSI 2ème année)
+Lycée Anfa: Informatique (TSI 1ère année)
+Lycée Anfa: traduction (TSI 1ère année)
+Lycée Anfa: SI (TSI 1ère année)
+Lycée Anfa: Physique (TSI 2ème année)
+Lycée Anfa: Français (TSI 2ème année)
+Lycée Anfa: SI (TSI 2ème année)
+Lycée Bouregreg: Mathématiques (MP 1ère année)
+Lycée Bouregreg: Physique (MP 1ère année)
+Lycée Bouregreg: Informatique (MP 1ère année)
+Lycée Bouregreg: Mathématiques (MP 2ème année)
+Lycée Bouregreg: Physique (MP 2ème année)
+Lycée Bouregreg: Français (MP 2ème année)
+Lycée Bouregreg: Anglais (MP 2ème année)
+Lycée Bouregreg: Mathématiques (PSI 1ère année)
+Lycée Bouregreg: Physique (PSI 1ère année)
+Lycée Bouregreg: traduction (PSI 1ère année)
+Lycée Bouregreg: Anglais (PSI 2ème année)
+Lycée Bouregreg: Informatique (PSI 2ème année)
+Lycée Bouregreg: traduction (PSI 2ème année)
+Lycée Bouregreg: Physique (TSI 1ère année)
+Lycée Bouregreg: Anglais (TSI 1ère année)
+Lycée Bouregreg: Informatique (TSI 1ère année)
+Lycée Bouregreg: traduction (TSI 1ère année)
+Lycée Bouregreg: Mathématiques (TSI 2ème année)
+Lycée Bouregreg: Chimie (TSI 2ème année)
+Lycée Bouregreg: Français (TSI 2ème année)
+Lycée Bouregreg: Informatique (TSI 2ème année)
+Lycée Tiznit: Physique (TSI 1ère année)
+Lycée Tiznit: Français (TSI 1ère année)
+Lycée Tiznit: Anglais (TSI 1ère année)
+Lycée Tiznit: Informatique (TSI 2ème année)
+Lycée Tiznit: SI (TSI 2ème année)
+Lycée Tiznit: Mathématiques (ECS 1ère année)
+Lycée Tiznit: Chimie (ECS 1ère année)
+Lycée Tiznit: Français (ECS 1ère année)
+Lycée Tiznit: Anglais (ECS 1ère année)
+Lycée Tiznit: Informatique (ECS 1ère année)
+Lycée Tiznit: Physique (ECS 2ème année)
+Lycée Tiznit: Chimie (ECS 2ème année)
+Lycée Tiznit: Anglais (ECS 2ème année)
+Lycée Tiznit: traduction (ECS 2ème année)
+Lycée Tiznit: SI (ECS 2ème année)
+Lycée Tiznit: Informatique (MP 1ère année)
+Lycée Tiznit: traduction (MP 1ère année)
+Lycée Tiznit: SI (MP 1ère année)
+Lycée Tiznit: Mathématiques (MP 2ème année)
+Lycée Tiznit: Chimie (PSI 1ère année)
+Lycée Tiznit: Anglais (PSI 1ère année)
+Lycée Tiznit: traduction (PSI 1ère année)
+Lycée Tiznit: Français (PSI 2ème année)
+Lycée Tiznit: Anglais (PSI 2ème année)
+Lycée Tiznit: Informatique (PSI 2ème année)
+Lycée Tiznit: SI (PSI 2ème année)
+Lycée Masira: Mathématiques (ECS 1ère année)
+Lycée Masira: Français (ECS 1ère année)
+Lycée Masira: Physique (ECS 2ème année)
+Lycée Masira: Informatique (ECS 2ème année)
+Lycée Masira: traduction (ECS 2ème année)
+Lycée Masira: SI (ECS 2ème année)
+Lycée Masira: Mathématiques (MP 1ère année)
+Lycée Masira: Physique (MP 1ère année)
+Lycée Masira: Chimie (MP 1ère année)
+Lycée Masira: Français (MP 1ère année)
+Lycée Masira: Français (MP 2ème année)
+Lycée Masira: Mathématiques (ECT 1ère année)
+Lycée Masira: Chimie (ECT 1ère année)
+Lycée Masira: Mathématiques (ECT 2ème année)
+Lycée Masira: Chimie (ECT 2ème année)
+Lycée Masira: Physique (TSI 1ère année)
+Lycée Masira: Anglais (TSI 1ère année)
+Lycée Masira: Chimie (TSI 2ème année)
+Lycée Masira: SI (TSI 2ème année)
+Lycée Masira: Mathématiques (PSI 1ère année)
+Lycée Masira: Physique (PSI 1ère année)
+Lycée Masira: Informatique (PSI 2ème année)
+Lycée Masira: traduction (PSI 2ème année)
+Lycée Medina: traduction (TSI 1ère année)
+Lycée Medina: SI (TSI 1ère année)
+Lycée Medina: Mathématiques (TSI 2ème année)
+Lycée Medina: Physique (TSI 2ème année)
+Lycée Medina: SI (TSI 2ème année)
+Lycée Medina: Anglais (ECS 1ère année)
+Lycée Medina: SI (ECS 1ère année)
+Lycée Medina: Mathématiques (ECS 2ème année)
+Lycée Medina: Français (ECS 2ème année)
+Lycée Medina: Informatique (ECS 2ème année)
+Lycée Medina: SI (ECS 2ème année)
+Lycée Medina: Physique (ECT 1ère année)
+Lycée Medina: Français (ECT 1ère année)
+Lycée Medina: Informatique (ECT 1ère année)
+Lycée Medina: SI (ECT 1ère année)
+Lycée Medina: Mathématiques (ECT 2ème année)
+Lycée Medina: Chimie (ECT 2ème année)
+Lycée Medina: Informatique (ECT 2ème année)
+Lycée Medina: Physique (MP 1ère année)
+Lycée Medina: Français (MP 1ère année)
+Lycée Medina: Informatique (MP 1ère année)
+Lycée Medina: SI (MP 1ère année)
+Lycée Medina: Mathématiques (MP 2ème année)
+Lycée Medina: Français (MP 2ème année)
+Lycée Medina: SI (MP 2ème année)
+
+=== PERFORMANCE ===
+- Professeurs rapprochés: 77
+- Anciens enseignants: 61
+- Nouveaux: 12
+- 1er choix satisfaits: 86
+- 2ème choix satisfaits: 19
+- 3ème choix satisfaits: 0
+- Score moyen: 89.98

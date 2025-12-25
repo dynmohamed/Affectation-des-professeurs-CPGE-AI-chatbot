@@ -1,0 +1,2575 @@
+[
+  {
+    "id": "P001",
+    "nom": "Salma Ouarzaz",
+    "filiere": "TSI",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 81,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Ribat (Meknès)",
+    "choix": [
+      "Lycée Oued",
+      "Lycée Al Qods"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P002",
+    "nom": "Youssef Mahmoud",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P003",
+    "nom": "Fatima Choukri",
+    "filiere": "ECS",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 93,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Medina"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P004",
+    "nom": "Samir Mansouri",
+    "filiere": "ECS",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P005",
+    "nom": "Walid Rifi",
+    "filiere": "TSI",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 91,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P006",
+    "nom": "Rachid Mansouri",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 99,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Bouregreg"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P007",
+    "nom": "Salma Bouayad",
+    "filiere": "TSI",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P008",
+    "nom": "Mohammed Saâdi",
+    "filiere": "MP",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 80,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Bouregreg"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P009",
+    "nom": "Imane Mansouri",
+    "filiere": "MP",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P010",
+    "nom": "Mohammed Bouayad",
+    "filiere": "ECT",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 97,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Moulay Youssef (Kénitra)",
+    "choix": [
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P011",
+    "nom": "Samir Choukri",
+    "filiere": "PSI",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 95,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée Al Khawarizmi"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P012",
+    "nom": "Abdellah Ait Ben",
+    "filiere": "MP",
+    "matiere": "Anglais",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 93,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P013",
+    "nom": "Salma Choukri",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 85,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Ibn Sina (Rabat)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P014",
+    "nom": "Salma Zoufri",
+    "filiere": "TSI",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 92,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P015",
+    "nom": "Yassine Choukri",
+    "filiere": "ECS",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 82,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Anfa (Casablanca)",
+    "choix": [
+      "Lycée Ibn Sina",
+      "Lycée Sahara"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P016",
+    "nom": "Mohammed Benomar",
+    "filiere": "ECT",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 87,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Moulay Youssef"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P017",
+    "nom": "Nabil Ait Ben",
+    "filiere": "PSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 87,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Al Qods"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P018",
+    "nom": "Abdellah Ouarzaz",
+    "filiere": "MP",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 96,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Kasbah",
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P019",
+    "nom": "Abdellah Zoufri",
+    "filiere": "MP",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 88,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Moulay Youssef (Kénitra)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P020",
+    "nom": "Rachid Essaadi",
+    "filiere": "TSI",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 84,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Masira (Tétouan)",
+    "choix": [
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P021",
+    "nom": "Abdellah Hachim",
+    "filiere": "PSI",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 99,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Anfa (Casablanca)",
+    "choix": [
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P022",
+    "nom": "Imane Ziani",
+    "filiere": "MP",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 81,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P023",
+    "nom": "Rachid Rifi",
+    "filiere": "TSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tiznit (Agadir)",
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P024",
+    "nom": "Laila Ait Ben",
+    "filiere": "PSI",
+    "matiere": "Anglais",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 94,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P025",
+    "nom": "Salma Mansouri",
+    "filiere": "ECS",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P026",
+    "nom": "Samir Ziani",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 82,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Masira (Tétouan)",
+    "choix": [
+      "Lycée Medina",
+      "Lycée Al Qods"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P027",
+    "nom": "Zineb Choukri",
+    "filiere": "ECS",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 91,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Atlas (Meknès)",
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P028",
+    "nom": "Walid El Idrissi",
+    "filiere": "PSI",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 80,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P029",
+    "nom": "Salma Boulahya",
+    "filiere": "ECS",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 90,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Rissani",
+      "Lycée Bouregreg"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P030",
+    "nom": "Mohammed Aziz",
+    "filiere": "ECS",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 83,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Tadla",
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P031",
+    "nom": "Zineb Benomar",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 93,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P032",
+    "nom": "Nabil Choukri",
+    "filiere": "ECT",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 84,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P033",
+    "nom": "Samir Saâdi",
+    "filiere": "ECT",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P034",
+    "nom": "Rachid Ziani",
+    "filiere": "ECT",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 82,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Ribat",
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P035",
+    "nom": "Khadija Ait Ben",
+    "filiere": "ECT",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 91,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée Ribat",
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P036",
+    "nom": "Laila Boulahya",
+    "filiere": "PSI",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 87,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P037",
+    "nom": "Meryem Mansouri",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 94,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée El Fassi"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P038",
+    "nom": "Abdellah Rifi",
+    "filiere": "MP",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 92,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tiznit (Agadir)",
+    "choix": [
+      "Lycée Rif",
+      "Lycée El Fassi"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P039",
+    "nom": "Walid Benomar",
+    "filiere": "ECT",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P040",
+    "nom": "Imane Aziz",
+    "filiere": "ECT",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 80,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Khawarizmi (Kénitra)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P041",
+    "nom": "Omar Belkacem",
+    "filiere": "TSI",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 92,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P042",
+    "nom": "Reda Rifi",
+    "filiere": "PSI",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Rif",
+      "Lycée El Fassi"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P043",
+    "nom": "Imane Boulahya",
+    "filiere": "ECS",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 82,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Al Khawarizmi"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P044",
+    "nom": "Reda Ait Ben",
+    "filiere": "ECT",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 82,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Ibn Sina",
+      "Lycée Sahara"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P045",
+    "nom": "Karim Rifi",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 92,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P046",
+    "nom": "Zineb Aziz",
+    "filiere": "MP",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Ribat (Meknès)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P047",
+    "nom": "Meryem El Fassi",
+    "filiere": "PSI",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 86,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Anfa",
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P048",
+    "nom": "Rachid Zoufri",
+    "filiere": "TSI",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 95,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Medina"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P049",
+    "nom": "Karim Bouayad",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 91,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Atlas (Meknès)",
+    "choix": [
+      "Lycée Rissani",
+      "Lycée Bouregreg"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P050",
+    "nom": "Abdellah Choukri",
+    "filiere": "TSI",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 85,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Tiznit (Agadir)",
+    "choix": [
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P051",
+    "nom": "Meryem Essaadi",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 85,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rif (Marrakech)",
+    "choix": [
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P052",
+    "nom": "Reda Belkacem",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 91,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Tadla",
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P053",
+    "nom": "Khadija Boulahya",
+    "filiere": "TSI",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 83,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rif (Marrakech)",
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P054",
+    "nom": "Youssef Bennani",
+    "filiere": "ECT",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 93,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P055",
+    "nom": "Nabil Rifi",
+    "filiere": "TSI",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 94,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P056",
+    "nom": "Salma Benomar",
+    "filiere": "ECS",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 89,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Ibn Sina (Rabat)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P057",
+    "nom": "Rachid Mahmoud",
+    "filiere": "ECT",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 82,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P058",
+    "nom": "Nabil El Fassi",
+    "filiere": "TSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 88,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Atlas (Meknès)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P059",
+    "nom": "Khadija Bennani",
+    "filiere": "PSI",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 87,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Tadla",
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P060",
+    "nom": "Omar Boulahya",
+    "filiere": "PSI",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Tiznit (Agadir)",
+    "choix": [
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P061",
+    "nom": "Nabil Ouarzaz",
+    "filiere": "TSI",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 100,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P062",
+    "nom": "Nabil Belkacem",
+    "filiere": "PSI",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 99,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tiznit (Agadir)",
+    "choix": [
+      "Lycée Anfa",
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P063",
+    "nom": "Fatima Bennani",
+    "filiere": "ECT",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 90,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Al Qods",
+      "Lycée Medina",
+      "Lycée Oued"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P064",
+    "nom": "Walid Belkacem",
+    "filiere": "ECT",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 100,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P065",
+    "nom": "Ahmed Benomar",
+    "filiere": "ECT",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 90,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Anfa (Casablanca)",
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P066",
+    "nom": "Yassine Belkacem",
+    "filiere": "ECT",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 89,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Al Khawarizmi",
+      "Lycée Moulay Youssef"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P067",
+    "nom": "Reda El Idrissi",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 89,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P068",
+    "nom": "Omar Rifi",
+    "filiere": "ECT",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 100,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Ribat",
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P069",
+    "nom": "Walid Ouarzaz",
+    "filiere": "TSI",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée Moulay Youssef"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P070",
+    "nom": "Samir Essaadi",
+    "filiere": "PSI",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 94,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée Oued",
+      "Lycée Al Qods",
+      "Lycée Medina"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P071",
+    "nom": "Imane El Idrissi",
+    "filiere": "PSI",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 83,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Tiznit (Agadir)",
+    "choix": [
+      "Lycée Ribat",
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P072",
+    "nom": "Rachid Belkacem",
+    "filiere": "ECS",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 94,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Masira (Tétouan)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P073",
+    "nom": "Walid Boulahya",
+    "filiere": "TSI",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 90,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P074",
+    "nom": "Ahmed Mansouri",
+    "filiere": "ECT",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 100,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Ibn Sina",
+      "Lycée Sahara"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P075",
+    "nom": "Reda Bennani",
+    "filiere": "ECS",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 87,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Ribat (Meknès)",
+    "choix": [
+      "Lycée Sahara"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P076",
+    "nom": "Mohammed Mahmoud",
+    "filiere": "ECT",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P077",
+    "nom": "Meryem Benomar",
+    "filiere": "TSI",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 93,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Khawarizmi (Kénitra)",
+    "choix": [
+      "Lycée Medina",
+      "Lycée Al Qods",
+      "Lycée Oued"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P078",
+    "nom": "Khadija El Amrani",
+    "filiere": "PSI",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 80,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P079",
+    "nom": "Samir Zoufri",
+    "filiere": "ECS",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 88,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Moulay Youssef",
+      "Lycée Al Khawarizmi"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P080",
+    "nom": "Zineb Essaadi",
+    "filiere": "PSI",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P081",
+    "nom": "Khadija El Fassi",
+    "filiere": "ECT",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 82,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P082",
+    "nom": "Hicham Ouarzaz",
+    "filiere": "ECS",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 93,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Moulay Youssef (Kénitra)",
+    "choix": [
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P083",
+    "nom": "Ahmed El Fassi",
+    "filiere": "MP",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Moulay Youssef (Kénitra)",
+    "choix": [
+      "Lycée Al Qods"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P084",
+    "nom": "Hicham Benomar",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 93,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P085",
+    "nom": "Rachid Bouayad",
+    "filiere": "MP",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 95,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée Oued"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P086",
+    "nom": "Khadija Saâdi",
+    "filiere": "MP",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P087",
+    "nom": "Ahmed Ouarzaz",
+    "filiere": "TSI",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P088",
+    "nom": "Samir Benomar",
+    "filiere": "MP",
+    "matiere": "Anglais",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 88,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Al Qods"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P089",
+    "nom": "Yassine Mansouri",
+    "filiere": "ECS",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Ibn Sina",
+      "Lycée Sahara"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P090",
+    "nom": "Omar Zoufri",
+    "filiere": "ECT",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P091",
+    "nom": "Hicham Hachim",
+    "filiere": "MP",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 83,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Moulay Youssef (Kénitra)",
+    "choix": [
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P092",
+    "nom": "Omar Ouarzaz",
+    "filiere": "MP",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 95,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Khawarizmi (Kénitra)",
+    "choix": [
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P093",
+    "nom": "Fatima Boulahya",
+    "filiere": "PSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 87,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée Al Qods",
+      "Lycée Medina"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P094",
+    "nom": "Mohammed Boulahya",
+    "filiere": "ECS",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 83,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P095",
+    "nom": "Nabil Aziz",
+    "filiere": "PSI",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 83,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Moulay Youssef"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P096",
+    "nom": "Walid Mansouri",
+    "filiere": "MP",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P097",
+    "nom": "Karim Ouarzaz",
+    "filiere": "PSI",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 94,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Bouregreg",
+      "Lycée Rissani"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P098",
+    "nom": "Salma Essaadi",
+    "filiere": "ECT",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 98,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Ribat (Meknès)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P099",
+    "nom": "Laila Mahmoud",
+    "filiere": "ECS",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 98,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Kasbah",
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P100",
+    "nom": "Zineb Ziani",
+    "filiere": "PSI",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 81,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée Bouregreg"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P101",
+    "nom": "Laila Belkacem",
+    "filiere": "ECT",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P102",
+    "nom": "Yassine El Amrani",
+    "filiere": "ECT",
+    "matiere": "Anglais",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 90,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P103",
+    "nom": "Laila Hachim",
+    "filiere": "ECS",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P104",
+    "nom": "Hicham Boulahya",
+    "filiere": "ECT",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 82,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Tadla (Tétouan)",
+    "choix": [
+      "Lycée Sahara"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P105",
+    "nom": "Rachid Choukri",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 100,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P106",
+    "nom": "Laila Choukri",
+    "filiere": "PSI",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Kasbah",
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P107",
+    "nom": "Nabil Boulahya",
+    "filiere": "TSI",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 87,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Atlas (Meknès)",
+    "choix": [
+      "Lycée Moulay Youssef",
+      "Lycée Al Khawarizmi"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P108",
+    "nom": "Fatima Ouarzaz",
+    "filiere": "TSI",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 97,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P109",
+    "nom": "Nabil Mansouri",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 91,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Masira",
+      "Lycée Tadla"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P110",
+    "nom": "Karim Choukri",
+    "filiere": "PSI",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P111",
+    "nom": "Imane Zoufri",
+    "filiere": "ECS",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 89,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Anfa (Casablanca)",
+    "choix": [
+      "Lycée Medina"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P112",
+    "nom": "Zineb Zoufri",
+    "filiere": "TSI",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 88,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Al Khawarizmi (Kénitra)",
+    "choix": [
+      "Lycée Rissani"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P113",
+    "nom": "Hicham Mahmoud",
+    "filiere": "PSI",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 81,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P114",
+    "nom": "Nabil Saâdi",
+    "filiere": "TSI",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 87,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P115",
+    "nom": "Walid Hachim",
+    "filiere": "PSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 84,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Tiznit",
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P116",
+    "nom": "Youssef El Idrissi",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 93,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Bouregreg",
+      "Lycée Rissani"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P117",
+    "nom": "Youssef Benomar",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 96,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Anfa",
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P118",
+    "nom": "Karim Bennani",
+    "filiere": "TSI",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 96,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P119",
+    "nom": "Samir Bouayad",
+    "filiere": "TSI",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 83,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P120",
+    "nom": "Khadija Ziani",
+    "filiere": "MP",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 88,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Tadla",
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P121",
+    "nom": "Walid Mahmoud",
+    "filiere": "ECS",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Anfa (Casablanca)",
+    "choix": [
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P122",
+    "nom": "Laila El Amrani",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 80,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Ibn Sina (Rabat)",
+    "choix": [
+      "Lycée Oued",
+      "Lycée Medina"
+    ],
+    "ville": "Tanger"
+  },
+  {
+    "id": "P123",
+    "nom": "Abdellah Mansouri",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 83,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P124",
+    "nom": "Ahmed Zoufri",
+    "filiere": "MP",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 90,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Sahara (Rabat)",
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P125",
+    "nom": "Salma Hachim",
+    "filiere": "ECS",
+    "matiere": "Physique",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 84,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Moulay Youssef (Kénitra)",
+    "choix": [
+      "Lycée Tadla",
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P126",
+    "nom": "Khadija Ouarzaz",
+    "filiere": "MP",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 98,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P127",
+    "nom": "Nabil Ziani",
+    "filiere": "ECT",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 94,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Ibn Sina (Rabat)",
+    "choix": [
+      "Lycée Atlas"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P128",
+    "nom": "Hicham Saâdi",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 81,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Kasbah (Casablanca)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P129",
+    "nom": "Karim Boulahya",
+    "filiere": "TSI",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 95,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Anfa (Casablanca)",
+    "choix": [
+      "Lycée Al Khawarizmi",
+      "Lycée Moulay Youssef"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P130",
+    "nom": "Ahmed Aziz",
+    "filiere": "ECT",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 81,
+    "rapprochement": true,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P131",
+    "nom": "Abdellah El Fassi",
+    "filiere": "ECS",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 89,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Essaouira (Agadir)",
+    "choix": [
+      "Lycée Kasbah",
+      "Lycée Anfa"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P132",
+    "nom": "Meryem Aziz",
+    "filiere": "ECT",
+    "matiere": "Physique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 89,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P133",
+    "nom": "Reda Ouarzaz",
+    "filiere": "MP",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 82,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Bouregreg (Fès)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P134",
+    "nom": "Karim Zoufri",
+    "filiere": "ECS",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 99,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Sahara (Rabat)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P135",
+    "nom": "Laila Bennani",
+    "filiere": "ECS",
+    "matiere": "Chimie",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Oued (Tanger)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P136",
+    "nom": "Youssef Ait Ben",
+    "filiere": "ECT",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 88,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P137",
+    "nom": "Reda El Fassi",
+    "filiere": "MP",
+    "matiere": "Anglais",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 91,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Masira"
+    ],
+    "ville": "Tétouan"
+  },
+  {
+    "id": "P138",
+    "nom": "Reda Mahmoud",
+    "filiere": "ECS",
+    "matiere": "Anglais",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 85,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée Saadi"
+    ],
+    "ville": "Oujda"
+  },
+  {
+    "id": "P139",
+    "nom": "Abdellah Mahmoud",
+    "filiere": "ECS",
+    "matiere": "SI",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 83,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Masira (Tétouan)",
+    "choix": [
+      "Lycée Rissani"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P140",
+    "nom": "Khadija Hachim",
+    "filiere": "PSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 100,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée Atlas",
+      "Lycée Ribat"
+    ],
+    "ville": "Meknès"
+  },
+  {
+    "id": "P141",
+    "nom": "Meryem El Amrani",
+    "filiere": "MP",
+    "matiere": "traduction",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 80,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée El Fassi (Marrakech)",
+    "choix": [
+      "Lycée Sahara",
+      "Lycée Ibn Sina"
+    ],
+    "ville": "Rabat"
+  },
+  {
+    "id": "P142",
+    "nom": "Ahmed Mahmoud",
+    "filiere": "ECT",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 86,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Rissani",
+      "Lycée Bouregreg"
+    ],
+    "ville": "Fès"
+  },
+  {
+    "id": "P143",
+    "nom": "Youssef Saâdi",
+    "filiere": "TSI",
+    "matiere": "Chimie",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 97,
+    "rapprochement": false,
+    "etablissement_actuel": null,
+    "choix": [
+      "Lycée Al Khawarizmi",
+      "Lycée Moulay Youssef"
+    ],
+    "ville": "Kénitra"
+  },
+  {
+    "id": "P144",
+    "nom": "Reda Ziani",
+    "filiere": "ECT",
+    "matiere": "Français",
+    "niveau": [
+      "2ème année"
+    ],
+    "score": 92,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P145",
+    "nom": "Yassine El Fassi",
+    "filiere": "MP",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 84,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Medina (Tanger)",
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P146",
+    "nom": "Hicham El Amrani",
+    "filiere": "PSI",
+    "matiere": "Informatique",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 97,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Al Qods (Tanger)",
+    "choix": [
+      "Lycée Essaouira"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P147",
+    "nom": "Khadija Choukri",
+    "filiere": "PSI",
+    "matiere": "Mathématiques",
+    "niveau": [
+      "1ère année"
+    ],
+    "score": 100,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Masira (Tétouan)",
+    "choix": [
+      "Lycée Essaouira",
+      "Lycée Tiznit"
+    ],
+    "ville": "Agadir"
+  },
+  {
+    "id": "P148",
+    "nom": "Ahmed Ziani",
+    "filiere": "ECS",
+    "matiere": "traduction",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 99,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Saadi (Oujda)",
+    "choix": [
+      "Lycée Anfa",
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  },
+  {
+    "id": "P149",
+    "nom": "Abdellah Benomar",
+    "filiere": "PSI",
+    "matiere": "Français",
+    "niveau": [
+      "1ère année",
+      "2ème année"
+    ],
+    "score": 91,
+    "rapprochement": false,
+    "etablissement_actuel": "Lycée Rissani (Fès)",
+    "choix": [
+      "Lycée El Fassi",
+      "Lycée Rif"
+    ],
+    "ville": "Marrakech"
+  },
+  {
+    "id": "P150",
+    "nom": "Khadija Mansouri",
+    "filiere": "MP",
+    "matiere": "SI",
+    "niveau": [
+      "2ème année",
+      "1ère année"
+    ],
+    "score": 94,
+    "rapprochement": true,
+    "etablissement_actuel": "Lycée Rif (Marrakech)",
+    "choix": [
+      "Lycée Anfa",
+      "Lycée Kasbah"
+    ],
+    "ville": "Casablanca"
+  }
+]
